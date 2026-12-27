@@ -62,28 +62,15 @@ export const Navbar: React.FC<NavbarProps> = ({
         {/* Right Actions */}
         <div className="flex items-center gap-2.5">
           {view === 'public' ? (
-            <>
-              <button
-                onClick={() => onToggleView('admin')}
-                title="Open Internal Portfolio Manager"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900/70 px-3 py-1.5 text-xs font-medium text-zinc-300 transition-all hover:border-zinc-700 hover:text-white"
-              >
-                <SlidersHorizontal className="h-3.5 w-3.5" />
-                <span className="hidden sm:inline">Manager</span>
-                <span className="rounded bg-zinc-800 px-1.5 py-0.5 font-mono text-[10px] text-zinc-400">
-                  {totalProjects}
-                </span>
-              </button>
-              <a
-                href={buildInquiryWhatsAppUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-lg bg-white px-3.5 py-1.5 text-xs font-semibold text-zinc-950 transition-all hover:bg-zinc-200"
-              >
-                <span>Start a Project</span>
-                <ArrowUpRight className="h-3.5 w-3.5" />
-              </a>
-            </>
+            <a
+              href={buildInquiryWhatsAppUrl()}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-white px-3.5 py-1.5 text-xs font-semibold text-zinc-950 transition-all hover:bg-zinc-200"
+            >
+              <span>Start a Project</span>
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </a>
           ) : (
             <button
               onClick={() => onToggleView('public')}

@@ -1,13 +1,13 @@
 import React from 'react';
-import { ArrowUpRight, Mail, MessageCircle, SlidersHorizontal } from 'lucide-react';
+import { ArrowUpRight, Mail, MessageCircle } from 'lucide-react';
 import { SITE_CONFIG, buildInquiryWhatsAppUrl } from '../config/site';
 
 interface FooterProps {
-  onOpenAdmin: () => void;
-  totalProjects: number;
+  onOpenAdmin?: () => void;
+  totalProjects?: number;
 }
 
-export const Footer: React.FC<FooterProps> = ({ onOpenAdmin, totalProjects }) => {
+export const Footer: React.FC<FooterProps> = () => {
   return (
     <footer className="border-t border-white/[0.07] bg-zinc-950">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
@@ -56,13 +56,6 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdmin, totalProjects }) =>
             <a href="#capabilities" className="hover:text-zinc-300">
               Capabilities
             </a>
-            <button
-              onClick={onOpenAdmin}
-              className="inline-flex items-center gap-1.5 text-zinc-400 transition-colors hover:text-amber-300"
-            >
-              <SlidersHorizontal className="h-3 w-3" />
-              <span>Portfolio Manager ({totalProjects})</span>
-            </button>
           </div>
         </div>
       </div>
