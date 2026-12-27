@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUpRight, Layers, SlidersHorizontal, ArrowLeft } from 'lucide-react';
+import { ArrowUpRight, Layers, MessageCircle, SlidersHorizontal, ArrowLeft } from 'lucide-react';
 import { SITE_CONFIG, buildInquiryWhatsAppUrl } from '../config/site';
 
 interface NavbarProps {
@@ -62,15 +62,28 @@ export const Navbar: React.FC<NavbarProps> = ({
         {/* Right Actions */}
         <div className="flex items-center gap-2.5">
           {view === 'public' ? (
-            <a
-              href={buildInquiryWhatsAppUrl()}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-lg bg-white px-3.5 py-1.5 text-xs font-semibold text-zinc-950 transition-all hover:bg-zinc-200"
-            >
-              <span>Start a Project</span>
-              <ArrowUpRight className="h-3.5 w-3.5" />
-            </a>
+            <div className="flex items-center gap-2">
+              <a
+                href={buildInquiryWhatsAppUrl()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-400 px-3 py-1.5 text-xs font-semibold text-zinc-950 transition-colors hover:bg-emerald-300"
+              >
+                <MessageCircle className="h-3.5 w-3.5 shrink-0" />
+                <span>WhatsApp</span>
+                <span className="hidden sm:inline">Inquiry</span>
+              </a>
+              <a
+                href={buildInquiryWhatsAppUrl()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-lg bg-white px-3.5 py-1.5 text-xs font-semibold text-zinc-950 transition-all hover:bg-zinc-200"
+              >
+                <span className="hidden sm:inline">Start a Project</span>
+                <span className="sm:hidden">Start</span>
+                <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
+              </a>
+            </div>
           ) : (
             <button
               onClick={() => onToggleView('public')}
