@@ -1,0 +1,2368 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-27T10:35:08+05:30",
+  "portfolioTitle": "Ven² Innovations — Web, Dashboard & PWA Portfolio",
+  "summaryStats": {
+    "totalEntries": 43,
+    "localFoldersScanned": 36,
+    "liveOnlyWebProjectsAdded": 7,
+    "totalWithLiveUrl": 11,
+    "distinctActiveProjects": 39,
+    "archiveAndTemplateFolders": 4,
+    "showcaseRecommendedCount": 31,
+    "featuredFlagshipCount": 16,
+    "byStatus": {
+      "Live": 15,
+      "Needs Polish": 22,
+      "Prototype": 6
+    },
+    "byComplexity": {
+      "High": 19,
+      "Medium": 18,
+      "Low": 6
+    },
+    "bySourceType": {
+      "local-folder": 32,
+      "local-and-live": 4,
+      "live-url": 7
+    }
+  },
+  "serviceScopeMatrix": {
+    "coreStrengths": [
+      {
+        "title": "Modern Corporate, Editorial & Luxury Brand Websites",
+        "description": "High-converting responsive websites with bespoke design systems, bilingual localization (English/Telugu/Hindi), scroll storytelling, SEO/OG metadata, WhatsApp lead capture, and optional 3D WebGL hero scenes.",
+        "provenBy": [
+          "Navya",
+          "Frutcake",
+          "VenSquare",
+          "Foviz",
+          "Aptskola",
+          "BRT Agro"
+        ]
+      },
+      {
+        "title": "Offline-First Progressive Web Apps (PWAs)",
+        "description": "Installable mobile-first web apps with Service Worker caching, manifest icons, Wake Lock support, LocalStorage/IndexedDB persistence, and zero-install QR access for venue or field resilience.",
+        "provenBy": [
+          "Thoma",
+          "Houssie",
+          "Puzzles Quest",
+          "Veekshita",
+          "CoreAlign",
+          "All day games",
+          "Quest90"
+        ]
+      },
+      {
+        "title": "Multi-Role Dashboards, Portals & Operational Tools",
+        "description": "Role-gated workspaces (Admin / Owner / Staff / Coach / Parent / Guard / Resident) powered by Supabase (Postgres + Realtime + RLS), Firebase Firestore, or Google Sheets Apps Script proxies, with Excel/CSV import and printable reports.",
+        "provenBy": [
+          "Chess Dashboard",
+          "DSRV",
+          "BRT Agritech",
+          "Thoma",
+          "Frutcake",
+          "Tmemes"
+        ]
+      },
+      {
+        "title": "Interactive Games, Assessments & Gamified Learning Platforms",
+        "description": "Real-time timed puzzle arenas, procedural generators (mazes, word searches, sudoku, dot-to-dot, tangrams), chess engines (`chess.js`), implicit psychometric tests, Web Audio API sound synthesis, and live leaderboards.",
+        "provenBy": [
+          "Puzzles Quest",
+          "Chess Quest",
+          "Chess Puzzles",
+          "Freemium-Chess",
+          "All day games",
+          "CoreAlign",
+          "Kids KDP",
+          "Maan vs Tosh Fun"
+        ]
+      },
+      {
+        "title": "Automated Publishing, PDF & Document Generation Engines",
+        "description": "Client-side (`pdf-lib`, `jsPDF`) and server-side (`PDFKit`, `ReportLab`) pipelines that assemble print-ready 300-DPI PDFs, KDP full-wrap covers, daily digests, and downloadable reports with automated QA verification.",
+        "provenBy": [
+          "KDP",
+          "Kids KDP",
+          "Maan vs Tosh Fun",
+          "Comic",
+          "All day games",
+          "Aptskola"
+        ]
+      },
+      {
+        "title": "AI-Assisted Media, OCR & Computer Vision Workflows",
+        "description": "Practical browser- and Python-backed AI integrations including Gemini structured content generation, Tesseract.js slip OCR, MediaPipe FaceMesh WebAR try-on/pose estimation, CIEDE2000 perceptual color matching, and automated short-form video assembly.",
+        "provenBy": [
+          "OrnKart",
+          "RawD",
+          "BRT Agritech",
+          "BlouseMatch",
+          "Bookworms",
+          "D_Fash",
+          "AptSkola_AI Clips",
+          "Comic"
+        ]
+      },
+      {
+        "title": "Community, Discovery & Content Moderation Hubs",
+        "description": "Searchable directories, Leaflet interactive map discovery, template editors, audio soundboards, crowd voting/polling, scheduled GitHub Actions scrapers, and admin review queues.",
+        "provenBy": [
+          "Tmemes",
+          "Chai Index",
+          "RawD",
+          "Houssie"
+        ]
+      },
+      {
+        "title": "Vertical Industry ERPs, Accounting & Healthcare Portals",
+        "description": "Domain-tailored operational suites built around Indian business workflows (INR `₹`, GST GSTR-1/3B ITC, Khata ledgers, keyboard hotkeys, fuel-station UST tank dips & DSRs, hospital LIS/OPD/IPD/pharmacy modules, and debt-recovery agent portals).",
+        "provenBy": [
+          "BRT Prime",
+          "Teja Fuel Station",
+          "Sanjeevani Hospital",
+          "Nexus Collections",
+          "AgroSync / SpiceLink",
+          "Thoma"
+        ]
+      }
+    ],
+    "adjacentCapabilities": [
+      {
+        "title": "Production Payment Gateway & Subscription Checkout",
+        "description": "Upgrading existing Razorpay/UPI checkout flows (already proven in Aptskola and mocked in OrnKart/Kids KDP) into full server-verified webhook billing, subscriptions, and GST invoicing."
+      },
+      {
+        "title": "Cloud Hosting of Python AI/Media Pipelines",
+        "description": "Containerizing existing local FastAPI services (BlouseMatch, Bookworms, RawD audio analysis, Comic Studio, AptSkola AI Clips) onto managed GPU/CPU workers (Modal, Fly.io, Railway, Cloud Run) with async job queues."
+      },
+      {
+        "title": "Managed Multi-Tenant SaaS Auth & Billing",
+        "description": "Evolving current tenant-slug and role-gate patterns (BRT Agritech, Chess Dashboard) into hardened Supabase Auth SSO/OAuth, strict row-level security policies, and metered usage dashboards."
+      },
+      {
+        "title": "Headless E-Commerce & Inventory Sync",
+        "description": "Extending boutique catalogs and cart drawers (Frutcake, OrnKart, BlouseMatch) with headless Shopify/Medusa APIs, shipping aggregators (Shiprocket), and automated order notifications."
+      },
+      {
+        "title": "Push Notifications & Omnichannel Messaging",
+        "description": "Replacing client-side `wa.me` links and browser alerts with official WhatsApp Business Cloud API templates, Web Push (VAPID), and automated Telegram/EmailJS transactional sequences."
+      },
+      {
+        "title": "Analytics, A/B Testing & Programmatic SEO",
+        "description": "Layering GA4 conversion funnels, PostHog/Plausible telemetry, dynamic Open Graph images, and schema.org structured data across existing Next.js and Vite deployments."
+      }
+    ],
+    "outOfScopePartnerNeeded": [
+      {
+        "title": "High-Compliance Financial, Banking & Custody Systems",
+        "description": "PCI-DSS Level 1 card vaulting, real-money escrow/wallet custody, KYC/AML verification, or regulated real-money gaming (RMG) licensing and payouts."
+      },
+      {
+        "title": "Regulated Healthcare & Medical Device Platforms",
+        "description": "HIPAA/DISHA-certified EHR integrations, clinically validated diagnostics, or medical-grade biometric telemetry beyond wellness/nutrition calculators."
+      },
+      {
+        "title": "Custom Distributed Backend & High-Throughput Infrastructure",
+        "description": "Multi-region Kubernetes orchestration, custom streaming media transcoding farms (HLS/WebRTC SFUs), or low-latency global multiplayer game servers beyond Supabase Realtime."
+      },
+      {
+        "title": "Native iOS / Android Hardware-Level Apps & Firmware",
+        "description": "Embedded IoT/BLE firmware, native Swift/Kotlin sensor daemons, or deep OS-level integrations requiring dedicated mobile/embedded engineering partners."
+      },
+      {
+        "title": "Enterprise Security Audits, SOC 2 & Penetration Testing",
+        "description": "Formal third-party VAPT certification, ISO 27001 / SOC 2 compliance engineering, and custom enterprise IAM/SAML federation programs."
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "pica-academy",
+      "folderName": "PICA",
+      "name": "PICA — Pratyusha International Chess Academy",
+      "category": "Corporate Website (3D WebGL)",
+      "businessValue": "Elevates a Grandmaster-led chess academy into a world-class digital brand with an ambient 3D glass chessboard that captivates parents. Guides visitors effortlessly through programs, achievements, campuses, and WhatsApp/database inquiry capture.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS v4",
+        "Three.js",
+        "React Three Fiber",
+        "Drei",
+        "GSAP",
+        "Supabase",
+        "GitHub Actions"
+      ],
+      "keyFeatures": [
+        "Custom Three.js WebGL ambient chessboard with frosted crystal glass pieces and glowing golden Queen centerpiece",
+        "Rotating 3D typographic arc spotlighting Founder WGM Bodda Pratyusha",
+        "One-click cinematic Auto Tour mode synchronizing smooth page scroll with 3D camera glides",
+        "Six structured coaching program tiers, tournament victory carousel, leadership spotlight, and campus FAQs",
+        "Supabase-backed contact inquiry form with WhatsApp integration"
+      ],
+      "complexity": "High",
+      "status": "Live",
+      "deploymentNote": "Nullified / excluded from public showcase per brand preference.",
+      "visualAssets": {
+        "ready": true,
+        "count": 18,
+        "highlights": [
+          "public/images/pica-logo-hq.png",
+          "public/images/pica-knight-isolated.png",
+          "public/images/pica-crest-base.png",
+          "public/images/pratyusha.jpg",
+          "public/images/tourney1.jpg",
+          "public/images/tourney2.jpg",
+          "public/images/tourney3.jpg",
+          "src/assets/hero.png"
+        ]
+      },
+      "featured": false,
+      "showcaseRecommended": false,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Regional sports and education academies often rely on dated brochure sites that fail to reflect the caliber of a Grandmaster-founded institution, losing high-intent parent inquiries.",
+        "solution": "We architected a high-contrast Vite + React landing experience layered over an interactive React Three Fiber WebGL chessboard, paired with a GSAP-driven Auto Tour and a Supabase-powered inquiry pipeline.",
+        "outcome": "Delivered a signature flagship web presence that combines authentic academy credibility (student portraits, tournament wins, 6 curriculum tracks) with luxury motion design and instant lead capture."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Elevates a Grandmaster-led chess academy into a world-class digital brand with an ambient 3D glass chessboard that captivates parents.",
+      "previewImage": "./assets/pica-logo.png",
+      "imageFit": "contain",
+      "needsScreenshotOrDocs": false
+    },
+    {
+      "id": "brt-agro",
+      "folderName": null,
+      "sourceType": "live-url",
+      "liveUrl": "https://www.brtagro.com/",
+      "name": "BRT Agro — Premium Dry Red Chillies Export Website",
+      "category": "Corporate Website (B2B Export)",
+      "businessValue": "Positions an Indian Guntur dry red chilli exporter as a trusted global supplier with lab-verified technical spec sheets and compliance badges. Converts international buyers into bulk FCL inquiries via structured quote forms, WhatsApp, and live chat.",
+      "techStack": [
+        "HTML5 / CSS3 / JS",
+        "Interactive Spec Tabs",
+        "Animated Metric Counters",
+        "WhatsApp Integration",
+        "Embedded Chat Widget",
+        "Responsive Dark Theme"
+      ],
+      "keyFeatures": [
+        "Product catalog covering 4 S17 Teja export grades (Stemless, Stemcut, Fatki/Fataka, Farmer Packing)",
+        "Interactive 4-tab technical specification table (Moisture, SHU Pungency, ASTA Color, Foreign Matter, Loose Seeds, Aflatoxin/Ochratoxin, Packaging)",
+        "Animated export metrics (15+ Destinations, 12,000+ Tons Annually, 99.8% Quality Pass Rate)",
+        "4-step processing & fumigation workflow, 6 global buyer testimonials, FAQ accordion, and compliance highlights (Spices Board, APEDA, ISO 22000, HACCP, FDA, EU)",
+        "Export Desk inquiry form capturing grade, Metric Tons, destination port, and specs, plus floating WhatsApp & chat widget"
+      ],
+      "complexity": "Medium",
+      "status": "Live",
+      "deploymentNote": "Verified live at https://www.brtagro.com/ (HTTP 200 OK).",
+      "visualAssets": {
+        "ready": true,
+        "count": 10,
+        "highlights": [
+          "10 live web images including red chilli hero background, BRT geometric logo, grade & process photography"
+        ]
+      },
+      "featured": true,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Global spice importers demand transparent lab specifications (ASTA color, SHU pungency, aflatoxin limits) and export compliance proof before requesting sample shipments.",
+        "solution": "Built a high-contrast B2B export showcase uniting interactive grade-specific spec tables, a 4-stage processing timeline, regulatory certifications, buyer social proof, and a dedicated FCL quote form with WhatsApp/chat escalation.",
+        "outcome": "Live on brtagro.com, transforming technical commodity sourcing into a credible, buyer-ready digital sales desk."
+      },
+      "visibility": "featured",
+      "isFlagship": true,
+      "showcaseTab": "Corporate & 3D WebGL",
+      "tagline": "Positions an Indian Guntur dry red chilli exporter as a trusted global supplier with lab-verified technical spec sheets and compliance badges.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": false
+    },
+    {
+      "id": "thoma-blooms",
+      "folderName": "Thoma",
+      "name": "Thoma BLOOMS — Budget & Product Costing PWA",
+      "category": "Financial Dashboard / Offline-First PWA",
+      "businessValue": "Gives boutique floral and gifting businesses complete control over CapEx/OpEx cash pools and exact unit-level BOM product costing in INR. Eliminates spreadsheet chaos with zero server hosting costs and full offline reliability.",
+      "techStack": [
+        "HTML5",
+        "CSS3",
+        "Vanilla JS (ES Modules)",
+        "PWA / Service Worker",
+        "Firebase (Optional Cloud Sync)",
+        "LocalStorage",
+        "GitHub Actions"
+      ],
+      "keyFeatures": [
+        "Dual-pool CapEx/OpEx budget dashboard tracking remaining balance, runway days, daily burn rate, and 70%/90% threshold alerts",
+        "Unit-aware material price catalog calculating effective units, pack cost, and exact cost per unit (₹/unit) across 9 unit types",
+        "Excel/CSV bulk import with live preview and automatic expense categorization",
+        "Inline SVG CapEx vs. OpEx donut charts, category breakdown bars, searchable ledger, and asset depreciation tags",
+        "BOM → COGS → Selling Price costing studio, order tracking, and P&L views",
+        "Complete branded PWA asset suite (round logo, maskable icons, Apple touch icon) and automated GitHub Pages deployment"
+      ],
+      "complexity": "High",
+      "status": "Live",
+      "deploymentNote": "Complete offline-first PWA with `.nojekyll`, Service Worker, branded icons, and GitHub Actions Pages workflow.",
+      "visualAssets": {
+        "ready": true,
+        "count": 7,
+        "highlights": [
+          "assets/logo.png",
+          "assets/logo-round.png",
+          "assets/icon-512.png",
+          "assets/icon-maskable-512.png",
+          "assets/apple-touch-icon.png",
+          "assets/icon-192.png",
+          "assets/icon.svg"
+        ]
+      },
+      "featured": true,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Small floral and handcrafted gifting studios juggle consumables, ribbons, tools, and seasonal bulk purchases without knowing their true per-bouquet COGS or remaining cash runway.",
+        "solution": "Crafted a zero-dependency, brand-harmonized offline-first PWA in INR (₹, en-IN) uniting budget pools, Excel/CSV bulk catalog imports, unit-aware pricing math, BOM costing, and optional Firebase cloud sync.",
+        "outcome": "Equips boutique founders with CFO-level margin clarity, automatic budget-burn warnings, and instant mobile installability with zero recurring SaaS or backend infrastructure bills."
+      },
+      "sourceType": "local-folder",
+      "visibility": "featured",
+      "isFlagship": true,
+      "showcaseTab": "PWAs & Operations",
+      "tagline": "Gives boutique floral and gifting businesses complete control over CapEx/OpEx cash pools and exact unit-level BOM product costing in INR.",
+      "previewImage": "./assets/thoma-logo.png",
+      "imageFit": "contain",
+      "needsScreenshotOrDocs": false
+    },
+    {
+      "id": "agrosync-spicelink",
+      "folderName": "BRT Agritech",
+      "name": "AgroSync / SpiceLink — Mandi Logistics & OCR Platform",
+      "category": "Operational Dashboard / B2B Web App",
+      "businessValue": "Digitizes agricultural commodity trading and mandi weighing by reading dot-matrix weighing slips automatically via in-browser OCR. Syncs lot transactions, tare weights, and multi-agent rates in real time across owners and field staff.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Tesseract.js",
+        "Supabase",
+        "Google Apps Script (Sheets API)",
+        "LocalStorage"
+      ],
+      "keyFeatures": [
+        "In-browser tesseract.js OCR pipeline with canvas image compression, grayscale upscaling, and padding for thermal/dot-matrix weighing slips",
+        "Multi-bag serial weight extraction detecting bag count, reported gross/net weight, and discrepancy verification",
+        "Dual-backend data sync supporting both Supabase Postgres and a plug-and-play Google Sheets Apps Script proxy",
+        "Multi-tenant sub-route architecture with Owner, Sub-User, and Admin dashboards",
+        "Master Data Grid with camera capture, tare/net calculation, rate-reason locking, and transaction audit modals"
+      ],
+      "complexity": "High",
+      "status": "Live",
+      "deploymentNote": "Verified live at https://brtagritech-cell.github.io/Agro/ (HTTP 200, login-gated `/Agro/` branch route with Cloud DB config, Owner/Sub-User/Master Admin login).",
+      "visualAssets": {
+        "ready": true,
+        "count": 1,
+        "highlights": [
+          "Agro-main/Agro-main/src/assets/hero.png"
+        ]
+      },
+      "featured": true,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Agricultural mandi buyers manually transcribe dozens of fading dot-matrix weighing slips into spreadsheets, introducing costly billing errors, delayed owner visibility, and reconciliation disputes.",
+        "solution": "Built a React + TypeScript logistics platform equipped with custom Canvas preprocessing and Tesseract.js OCR to extract multi-bag weights directly from mobile photos, backed by a flexible Supabase + Google Sheets sync layer.",
+        "outcome": "Eliminates repetitive manual entry for field agents, enforces Owner/Sub-User rate locks, and provides instant real-time lot valuation and reconciliation from any smartphone."
+      },
+      "sourceType": "local-and-live",
+      "liveUrl": "https://brtagritech-cell.github.io/Agro/",
+      "visibility": "featured",
+      "isFlagship": true,
+      "showcaseTab": "Business ERPs & Dashboards",
+      "tagline": "Digitizes agricultural commodity trading and mandi weighing by reading dot-matrix weighing slips automatically via in-browser OCR.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "vensquare",
+      "folderName": "VenSquare",
+      "name": "Ven R&D Labs — Engineering at Scale",
+      "category": "Corporate Website (Hardware & Deep-Tech)",
+      "businessValue": "Translates complex modular hardware, bio-integrated systems, and public safety R&D into a sleek, investor-ready corporate website. Features custom visual imagery and interactive spotlight UI effects with blazing-fast static load times.",
+      "techStack": [
+        "HTML5",
+        "CSS3",
+        "Vanilla JS"
+      ],
+      "keyFeatures": [
+        "Modern Bento-grid dark/high-contrast showcase highlighting Vision, Mission, Bio-Integrated Systems, Micro-Service Hardware, and Public Safety Tech",
+        "Mouse-tracking spotlight card glow effects, sticky glass header on scroll, and responsive mobile drawer navigation",
+        "Dedicated set of 4 custom domain-matched hero and capability visuals",
+        "Audited R&D Performance strip (99.8% Uptime Rating, 10x Prototyping Speed, 100% Auditable Design)"
+      ],
+      "complexity": "Low",
+      "status": "Live",
+      "deploymentNote": "Verified live at https://vensquare.in/ (HTTP 200). Displays Hyderabad R&D lab coordinates, 3 verticals, and performance metrics.",
+      "visualAssets": {
+        "ready": true,
+        "count": 4,
+        "highlights": [
+          "assets/images/hero_background.png",
+          "assets/images/bio_integrated.png",
+          "assets/images/micro_service.png",
+          "assets/images/public_safety.png"
+        ]
+      },
+      "featured": false,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Deep-tech and hardware startups often bury strong engineering credibility under dense academic PDFs or generic template websites.",
+        "solution": "Crafted a sharp, ultra-lightweight Bento-grid website with bespoke sci-fi/hardware imagery and interactive mouse-tracking spotlight cards using pure HTML/CSS/JS.",
+        "outcome": "Achieves near-instant load performance and a polished executive presence ready for investor decks and partner outreach."
+      },
+      "sourceType": "local-and-live",
+      "liveUrl": "https://vensquare.in/",
+      "visibility": "featured",
+      "isFlagship": true,
+      "showcaseTab": "Corporate & 3D WebGL",
+      "tagline": "Translates complex modular hardware, bio-integrated systems, and public safety R&D into a sleek, investor-ready corporate website.",
+      "previewImage": "./assets/vensquare-hero.png",
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": false
+    },
+    {
+      "id": "frutcake-boutique",
+      "folderName": "Frutcake",
+      "name": "Frut Cake — Artisanal Fruit Carvings Boutique",
+      "category": "Corporate Website / Boutique Storefront + CMS",
+      "businessValue": "Positions a health-conscious carved fruit cake brand as a luxury botanical boutique with rich photography and tiered showcase cards. Enables the owner to update pricing, banners, and gallery photos via a built-in admin panel without coding.",
+      "techStack": [
+        "HTML5",
+        "CSS3",
+        "Vanilla JS",
+        "Firebase Firestore/Storage",
+        "LocalStorage Fallback",
+        "WhatsApp Checkout"
+      ],
+      "keyFeatures": [
+        "Editorial landing page with dynamic top notice bar, glassmorphic sticky header, drifting hero pills, tier pricing, filterable gallery, lightbox, and FAQs",
+        "Passcode-gated Admin Dashboard (admin.html) supporting live banner edits, tier updates, and client-side image compression",
+        "Universal data layer running on Firebase Firestore/Storage with automatic LocalStorage fallback",
+        "Direct WhatsApp booking/checkout workflow and genuine extracted product photography"
+      ],
+      "complexity": "Medium",
+      "status": "WIP",
+      "deploymentNote": "Static architecture ready for GitHub Pages; original `.docx` briefs and duplicate extracted images should be cleaned before public repo deployment.",
+      "visualAssets": {
+        "ready": true,
+        "count": 27,
+        "highlights": [
+          "images/imperial-1.jpg",
+          "images/imperial-2.jpg",
+          "images/blossom-1.jpg",
+          "images/floral-1.jpg",
+          "images/extracted/imperial_1.png"
+        ]
+      },
+      "featured": false,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Boutique culinary brands need magazine-quality presentation and effortless menu/photo updates without paying for complex e-commerce platforms or ongoing developer retainers.",
+        "solution": "Designed a warm botanical editorial storefront paired with a lightweight passcode-protected Admin CMS, browser-side image compression, WhatsApp ordering, and Firebase/LocalStorage dual persistence.",
+        "outcome": "Equips the brand with 27 ready-to-showcase authentic product images, frictionless booking inquiries, and full self-serve control over seasonal tiers and announcements."
+      },
+      "sourceType": "local-folder",
+      "visibility": "featured",
+      "isFlagship": true,
+      "showcaseTab": "Corporate & 3D WebGL",
+      "tagline": "Positions a health-conscious carved fruit cake brand as a luxury botanical boutique with rich photography and tiered showcase cards.",
+      "previewImage": "./assets/frutcake-hero.jpg",
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": false
+    },
+    {
+      "id": "aptskola",
+      "folderName": "Aptskola",
+      "name": "Apt Skola — Scientific School Board Selection",
+      "category": "Interactive Assessment & Lead-Gen Web App",
+      "businessValue": "Helps parents avoid costly school-board mismatches (CBSE, ICSE, IB, IGCSE) through an interactive 15-year financial and psychometric analysis tool. Converts anxious inquiries into paid forensic reports via integrated checkout and automated report delivery.",
+      "techStack": [
+        "HTML5",
+        "Tailwind CSS",
+        "Vanilla JS",
+        "Web Workers",
+        "Razorpay",
+        "EmailJS",
+        "Google Analytics",
+        "LocalStorage",
+        "Custom Domain (CNAME)"
+      ],
+      "keyFeatures": [
+        "Multi-page funnel across landing page, interactive assessment, web app, and admin redirect",
+        "Off-main-thread Web Worker (worker.js) computing 15-year compounding fee projections and hidden 'Cost of Confusion' leakage",
+        "Live Razorpay payment integration supporting Essential, Premium, and Pro package tiers",
+        "Config-driven Admin control panel (admin-config.js) to toggle pricing, packages, upgrade modals, and report sections",
+        "EmailJS transactional delivery and WhatsApp lead capture with full Open Graph/SEO metadata"
+      ],
+      "complexity": "High",
+      "status": "Live",
+      "deploymentNote": "Configured with custom domain `aptskola.com` (CNAME), Google Analytics, EmailJS, and Razorpay checkout.",
+      "visualAssets": {
+        "ready": true,
+        "count": 4,
+        "highlights": [
+          "assets/og-image.png",
+          "assets/report_dashboard_preview.jpg",
+          "sample_report_preview.png",
+          "Foviz Ad.jpg"
+        ]
+      },
+      "featured": true,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Parents choosing between CBSE, ICSE, IB, and IGCSE face a 15-year financial commitment with little objective guidance, while traditional counseling fails to scale digitally.",
+        "solution": "Built a fast, zero-build-overhead multi-page platform featuring a Web Worker financial leakage calculator, structured diagnostic engine, dynamic pricing configuration, and live Razorpay + EmailJS fulfillment.",
+        "outcome": "A production-deployed monetization funnel on aptskola.com capable of calculating personalized board-fit risk scores, collecting payments seamlessly, and delivering executive previews without heavy server maintenance."
+      },
+      "sourceType": "local-and-live",
+      "liveUrl": "https://aptskola.com/",
+      "visibility": "featured",
+      "isFlagship": false,
+      "showcaseTab": "PWAs & Operations",
+      "tagline": "Helps parents avoid costly school-board mismatches (CBSE, ICSE, IB, IGCSE) through an interactive 15-year financial and psychometric analysis tool.",
+      "previewImage": "./assets/aptskola-preview.jpg",
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": false
+    },
+    {
+      "id": "foviz",
+      "folderName": "Foviz",
+      "name": "Foviz — Home of Apt Skola & Career GPS",
+      "category": "Corporate Website & Hiring Assessment",
+      "businessValue": "Establishes the parent brand behind Apt Skola with SEO-optimized structured data for 5D career guidance and board selection. Includes a built-in school-outreach sales aptitude assessment connected to Supabase.",
+      "techStack": [
+        "HTML5",
+        "React 18 (CDN)",
+        "Tailwind CSS",
+        "Babel Standalone",
+        "Supabase JS (db-client.js)",
+        "Schema.org JSON-LD",
+        "Custom Domain (CNAME)"
+      ],
+      "keyFeatures": [
+        "Live corporate portal for foviz.in with EducationalOrganization JSON-LD structured data and Open Graph tags",
+        "Bundled local Supabase client with jsDelivr fallback and browser-configurable Admin endpoint settings",
+        "Multi-section MCQ diagnostic evaluating school sales resilience, objection handling, and time management",
+        "Dedicated /admin redirect route for streamlined operations management"
+      ],
+      "complexity": "Medium",
+      "status": "Live",
+      "deploymentNote": "Configured with custom domain `foviz.in` (CNAME) and live Supabase connectivity.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": false,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Foviz needed a central parent brand hub that established search authority for scientific career guidance while doubling as a practical recruitment/assessment tool for its school-outreach team.",
+        "solution": "Engineered a lightweight single-page React experience backed by a self-bundled Supabase client, rich schema.org SEO metadata, and an integrated multi-section scenario assessment.",
+        "outcome": "Launched smoothly on foviz.in with zero build tooling complexity, resilient CDN fallbacks, and real-time backend persistence for candidate evaluations."
+      },
+      "sourceType": "local-and-live",
+      "liveUrl": "https://foviz.in/",
+      "visibility": "featured",
+      "isFlagship": false,
+      "showcaseTab": "Corporate & 3D WebGL",
+      "tagline": "Establishes the parent brand behind Apt Skola with SEO-optimized structured data for 5D career guidance and board selection.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "gatekeeper-ai",
+      "folderName": "DSRV",
+      "name": "GateKeeper AI — Accessible Visitor Management System",
+      "category": "Multi-Role Operations App / PWA",
+      "businessValue": "Makes apartment security safer and universally usable by replacing dense text logs with giant color-coded traffic-light cards and Hindi/English voice announcements for guards. Connects residents, kiosks, guards, and admins in real time.",
+      "techStack": [
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Firebase Firestore",
+        "Web Speech API (TTS)",
+        "Web Audio API",
+        "LocalStorage / BroadcastChannel",
+        "GitHub Actions"
+      ],
+      "keyFeatures": [
+        "Accessibility-first Guard Dashboard with massive GREEN/RED/YELLOW/BLUE decision cards and 48px flat codes",
+        "Multilingual TTS voice engine (Bilingual Hinglish, Hindi, English) with auto-announce and offline synthesized Web Audio chimes",
+        "Self-service Visitor Kiosk with camera capture and OTP quick verification",
+        "Resident Portal featuring pre-approve OTP modals, arrival cards, denial reasons, and WhatsApp invite sharing",
+        "Admin Panel with passcode lock, delete audit trail, and live Firebase configuration modal",
+        "Includes automated verification/test scripts (test-suite.js, verify.js) and GitHub Pages deployment workflow"
+      ],
+      "complexity": "High",
+      "status": "Live",
+      "deploymentNote": "GitHub Actions Pages workflow, `.nojekyll`, and `.env.production` configured; runs seamlessly in Firebase or LocalStorage fallback mode.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": true,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Most apartment visitor management apps rely on small English text UIs that create bottlenecks and entry errors for low-literate or non-literate security guards during peak hours.",
+        "solution": "Engineered an accessibility-first three-role web system combining traffic-light visual cards, multilingual Web Speech API announcements, hardware-synthesized audio chimes, camera kiosk check-in, and real-time Firestore sync with zero-config BroadcastChannel fallback.",
+        "outcome": "Cuts gate verification friction dramatically, empowers guards with unambiguous audio-visual cues, and deploys statically for ultra-low residential society operating costs."
+      },
+      "sourceType": "local-folder",
+      "visibility": "featured",
+      "isFlagship": false,
+      "showcaseTab": "PWAs & Operations",
+      "tagline": "Makes apartment security safer and universally usable by replacing dense text logs with giant color-coded traffic-light cards and Hindi/English voice announcements for guards.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "brt-prime",
+      "folderName": null,
+      "sourceType": "live-url",
+      "liveUrl": "https://ravitejabrt.github.io/BRTprime/",
+      "name": "BRT Prime — Double-Entry Accounting & GST ERP",
+      "category": "Enterprise Accounting & ERP Web App",
+      "businessValue": "Brings the speed and familiarity of Tally Prime keyboard-hotkey accounting directly into the browser with zero desktop installation. Supports voucher entry, inventory valuation, multi-bank Khata ledgers, GST (GSTR-1 & 3B ITC), and statutory financial statements in INR.",
+      "techStack": [
+        "Client-Side SPA",
+        "LocalStorage Double-Entry Engine",
+        "Keyboard Hotkeys (F2–F9, Alt+C)",
+        "GitHub Pages",
+        "INR / GST Localization"
+      ],
+      "keyFeatures": [
+        "Tally Prime-inspired Gateway interface with right-hand hotkey button bar (Date F2, Company F3, Contra F4, Payment F5, Receipt F6, Journal F7, Sales F8, Purchase F9, Debit/Credit Notes)",
+        "Executive KPI strip tracking Cash in Hand, Bank Balance, Debtors, Creditors, and Stock in Hand valuation",
+        "Masters management (Company Info, Ledgers, Inventory Masters) and Transactions (Vouchers, Day Book)",
+        "Utilities & Statutory modules: Khata & Banking, Multi-Bank manager, and GST Analysis (GSTR-1 & 3B ITC)",
+        "Financial Reports: Balance Sheet, Profit & Loss A/c, Stock Summary, Trial Balance, Outstanding Bills, and Ledger Statements"
+      ],
+      "complexity": "High",
+      "status": "Live",
+      "deploymentNote": "Verified live at https://ravitejabrt.github.io/BRTprime/ (HTTP 200 OK). Runs client-side via LocalStorage double-entry engine; background `/api/*` sync calls return 404/405 on static hosting.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": [
+          "Capture live screenshots of Gateway dashboard & hotkey bar for portfolio cards"
+        ]
+      },
+      "featured": true,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Indian SMB accountants rely heavily on fast keyboard-driven desktop software like Tally Prime and resist sluggish mouse-only cloud accounting apps.",
+        "solution": "Engineered a dark enterprise web ERP (BRT Prime) replicating familiar Tally-style keyboard workflows, double-entry ledgers, GST ITC modules, and financial statements inside a zero-install browser app backed by LocalStorage.",
+        "outcome": "Live on GitHub Pages, demonstrating deep domain fluency in Indian double-entry accounting, GST compliance UX, and keyboard-first productivity software."
+      },
+      "visibility": "featured",
+      "isFlagship": false,
+      "showcaseTab": "Business ERPs & Dashboards",
+      "tagline": "Brings the speed and familiarity of Tally Prime keyboard-hotkey accounting directly into the browser with zero desktop installation.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "teja-petrol-pump",
+      "folderName": null,
+      "sourceType": "live-url",
+      "liveUrl": "https://ravitejabrt.github.io/TejPetrolPump/",
+      "name": "Teja Fuel Station — Petrol Pump Operations & Accounting",
+      "category": "Vertical ERP / Fuel Station Operations Dashboard",
+      "businessValue": "Digitizes daily petrol pump operations—from underground tank dip readings and ullage safety checks to shift DSR sheets, fleet credit billing, and double-entry books. Cuts reconciliation errors and tracks PESO compliance in one unified INR dashboard.",
+      "techStack": [
+        "Client-Side SPA",
+        "Local Storage Engine",
+        "GitHub Pages",
+        "Live Clock & Operational KPIs",
+        "INR / BPCL Outlet Localization"
+      ],
+      "keyFeatures": [
+        "12-module sidebar across Main Operations (Dashboard, DSR, Tanker Decantation, Credit & Fleets), Inventory (Tanks & Dip Calibration, Nozzles & Fuel Rates), and Financials (Expenses, Parties/Loans, Double-Entry Ledger, Statutory Reports, Staff, Settings)",
+        "Real-time Underground Storage Tank (UST) monitoring for 4 tanks (MS Petrol, HSD A/B, Speed Petrol) showing % full, litres, dip height (cm), safe ullage, and water dip (mm)",
+        "Executive KPI strip: Total Fuel Stock (51,750 L / 85,000 L), Cash in Drawer, Bank Balance (UPI/Card split), Credit Receivables, and OMC Payables (BPCL)",
+        "Daily Fuel Retail Rates management, Shift Daily Sales Registers (DSR), Tanker Decantation & Credit Indent Slip actions",
+        "PESO & Metrology compliance tracker (license ID, expiry monitoring, daily 5L testing status) plus print shortcuts"
+      ],
+      "complexity": "High",
+      "status": "Live",
+      "deploymentNote": "Verified live at https://ravitejabrt.github.io/TejPetrolPump/ (HTTP 200 OK). Runs in local-only mode with live sample data; background `/api/*` sync endpoints return 404/405 on static hosting.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": [
+          "Capture live screenshots of UST tank level cards & DSR dashboard for portfolio cards"
+        ]
+      },
+      "featured": true,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Retail fuel outlets juggle underground tank dip calibration charts, water-dip checks, multi-nozzle shift DSRs, fleet credit indents, and OMC payables across paper registers and spreadsheets.",
+        "solution": "Built a 12-module fuel-station ERP (Teja Fuel Station) unifying real-time UST tank levels, safe ullage math, fuel-rate revisions, shift DSR workflows, PESO compliance tracking, and double-entry accounting.",
+        "outcome": "Live on GitHub Pages as a rich vertical-industry showcase proving tailored ERP engineering for Indian petroleum retail operations."
+      },
+      "visibility": "featured",
+      "isFlagship": false,
+      "showcaseTab": "Business ERPs & Dashboards",
+      "tagline": "Digitizes daily petrol pump operations—from underground tank dip readings and ullage safety checks to shift DSR sheets, fleet credit billing, and double-entry books.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "sanjeevani-hospital",
+      "folderName": null,
+      "sourceType": "live-url",
+      "liveUrl": "https://ravitejabrt.github.io/Hospital/",
+      "name": "Sanjeevani Hospital & Diagnostic Blood Center (HIS & LIS)",
+      "category": "Multi-Role Healthcare Operations Dashboard",
+      "businessValue": "Demonstrates an end-to-end Hospital Information System and NABL-style Blood Diagnostic Lab suite uniting six clinical and administrative roles in INR. Lets stakeholders preview phlebotomy, OPD consultations, IPD bed occupancy, pharmacy billing, and patient records in one click.",
+      "techStack": [
+        "Client-Side SPA",
+        "GitHub Pages",
+        "Multi-Role Persona Switcher",
+        "Local State / Mock DB Reset",
+        "INR (₹) Localization"
+      ],
+      "keyFeatures": [
+        "One-click persona switching across 6 operational portals: Blood Lab, Doctor OPD, Reception & IPD, Pharmacy & Billing, Patient Health Vault, and Admin Executive Dashboard",
+        "Blood Diagnostic Center (LIS) with test ordering, phlebotomy/analyzer/completed KPIs, sample cards (Lipid, CBC, HbA1c, Dengue), result entry, and printable reports",
+        "Doctor OPD suite with consultation queue, prescriptions, lab orders, and medical files",
+        "Reception & IPD Admissions managing patient registration, OPD tokens, and live 10-bed ward status",
+        "Pharmacy & Billing ledger (₹ paid vs. pending), Patient Health Vault (vitals, reports, prescriptions, bills), and Admin staff roster with role impersonation & DB reset"
+      ],
+      "complexity": "High",
+      "status": "Live",
+      "deploymentNote": "Verified live at https://ravitejabrt.github.io/Hospital/ (HTTP 200 OK). Runs client-side demo state; background `/api/*` requests return 404 on static GitHub Pages. Note: clinical/production HIPAA/DISHA deployment would require backend hardening & compliance partner.",
+      "visualAssets": {
+        "ready": true,
+        "count": 1,
+        "highlights": [
+          "Live interactive 6-role UI with staff portrait avatars (ready for portfolio screenshots)"
+        ]
+      },
+      "featured": true,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Healthcare clinic owners and buyers struggle to evaluate fragmented HIS, LIS, and pharmacy workflows without logging in and out of disconnected tools.",
+        "solution": "Built an interactive, zero-login client-side HIS + Blood Lab showcase uniting six distinct role dashboards—from phlebotomy and OPD tokens to pharmacy billing and patient vaults—with instant role impersonation and database reset.",
+        "outcome": "Live on GitHub Pages as a high-impact interactive demo proving complex multi-role operational UI engineering in an Indian clinical context."
+      },
+      "visibility": "featured",
+      "isFlagship": false,
+      "showcaseTab": "Business ERPs & Dashboards",
+      "tagline": "Demonstrates an end-to-end Hospital Information System and NABL-style Blood Diagnostic Lab suite uniting six clinical and administrative roles in INR.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "chess-stride",
+      "folderName": "Chess Dashboard",
+      "name": "Chess Stride — Coach & Parent Progress Platform",
+      "category": "Client Dashboard / SaaS Web App",
+      "businessValue": "Eliminates guesswork for parents investing in chess coaching by translating every lesson, daily puzzle, homework task, and tournament round into a visual progress report. Streamlines evaluation workflows for coaches and academy admins.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase",
+        "Recharts",
+        "chess.js",
+        "Lucide React"
+      ],
+      "keyFeatures": [
+        "Role-segregated workspaces for Admin, Coach, and Parent with role passcode modal",
+        "Interactive landing playable chessboard powered by chess.js",
+        "Three-pillar daily scoring system (Strategy Grasp /10, Puzzle Notation /10, Homework /10) rolled into a /30 grade & executive summary",
+        "Coach evaluation queue for reviewing uploaded puzzle screenshots and kid move notation submissions",
+        "Tournament hub tracking round-by-round W/L/D toggles, dates, locations, and Recharts visual analytics",
+        "13-table normalized Supabase SQL schema with seed scripts and Admin Reports workspace"
+      ],
+      "complexity": "High",
+      "status": "WIP",
+      "deploymentNote": "Full 13-table Supabase schema and seed data complete; needs branded visual assets and final production auth hardening.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": true,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Chess coaching often lacks structured reporting, leaving parents unable to see daily tactical growth, homework accountability, or tournament performance trends between classes.",
+        "solution": "Designed a multi-role Next.js and Supabase dashboard unifying lesson logging, screenshot-based puzzle notation reviews, homework grading, and round-by-round tournament tracking under a transparent 30-point daily rubric.",
+        "outcome": "Empowers coaches to grade submissions in seconds while giving parents and academy owners real-time Recharts performance visibility and printable executive summaries."
+      },
+      "sourceType": "local-folder",
+      "visibility": "lab",
+      "isFlagship": false,
+      "showcaseTab": "R&D Labs",
+      "tagline": "Eliminates guesswork for parents investing in chess coaching by translating every lesson, daily puzzle, homework task, and tournament round into a visual progress report.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "housie-qr",
+      "folderName": "Houssie",
+      "name": "Housie! — QR-to-Table Tambola Party PWA",
+      "category": "Real-Time Multiplayer PWA / Event Tool",
+      "businessValue": "Turns any café, corporate event, or house party into an instant live Tambola game with zero app downloads or logins. Players scan a table QR code, receive unique validated tickets, and claim prizes against a live voice caller.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS v4",
+        "React Router",
+        "Supabase Realtime",
+        "qrcode.react",
+        "Web Speech API",
+        "Vitest"
+      ],
+      "keyFeatures": [
+        "Three-route architecture: Landing (/), Host Caller Console (/host/:roomId), and Player Ticket View (/play/:roomId)",
+        "Zero-login QR-to-table onboarding with persistent player sessions and Wake Lock to keep screens active",
+        "Automated Indian Tambola ticket generator and dividend claim validator (Jaldi Five, Rows 1–3, Full House) backed by Vitest unit tests",
+        "Auto-calling timer with spoken Web Speech API number announcements, confetti celebrations, and winners podium",
+        "Supabase Realtime schema (housie_rooms, housie_players) with permissive room-scoped RLS"
+      ],
+      "complexity": "Medium",
+      "status": "WIP",
+      "deploymentNote": "Well-structured TypeScript codebase with Vitest unit tests and PWA icons; needs live Supabase keys configured and event screenshots.",
+      "visualAssets": {
+        "ready": true,
+        "count": 3,
+        "highlights": [
+          "public/icon-512.png",
+          "public/icon-192.png",
+          "public/icon.svg"
+        ]
+      },
+      "featured": true,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Running Tambola/Housie at live venues involves printing paper tickets, manual number-calling mistakes, and noisy claim disputes.",
+        "solution": "Developed a zero-install Vite + Supabase Realtime PWA where hosts broadcast auto-called numbers with voice synthesis and players join instantaneously by scanning a QR code on their phone.",
+        "outcome": "Delivers a frictionless, unit-tested multiplayer party experience with instant digital claim verification, podium celebrations, and zero friction for first-time players."
+      },
+      "sourceType": "local-folder",
+      "visibility": "lab",
+      "isFlagship": false,
+      "showcaseTab": "R&D Labs",
+      "tagline": "Turns any café, corporate event, or house party into an instant live Tambola game with zero app downloads or logins.",
+      "previewImage": "./assets/housie-icon.png",
+      "imageFit": "contain",
+      "needsScreenshotOrDocs": false
+    },
+    {
+      "id": "kids-kdp",
+      "folderName": "Kids KDP",
+      "name": "Kids KDP Activity Studio",
+      "category": "SaaS Tool / Automated Publishing App",
+      "businessValue": "Automates the creation of print-ready Amazon KDP children's activity books—saving publishers weeks of manual layout and verification work. Generates verified puzzles, wraps, covers, and marketing metadata in 300-DPI vector PDFs.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS v4",
+        "pdf-lib",
+        "LocalStorage",
+        "canvas-confetti",
+        "Vercel Config"
+      ],
+      "keyFeatures": [
+        "Algorithmic puzzle generators for BFS-verified mazes, age-tiered word searches, parametric dot-to-dot silhouettes, coloring outlines, and 4x4/6x6/9x9 sudoku",
+        "Automated QC engine checking maze solvability, word collisions, and duplicate pages",
+        "Interactive Page Inspector with live answer-key toggle and 1-click single-page seed regeneration",
+        "KDP 8.5\"×11\" book assembly engine with front matter, optional single-sided backing pages, 4-up solutions appendix, and full-wrap covers with dynamic spine bleed",
+        "Includes Kindle simulator, KDP rank audit modal, marketing suite, mock Razorpay pass modal, and WhatsApp print modal"
+      ],
+      "complexity": "High",
+      "status": "WIP",
+      "deploymentNote": "Vercel config present and automated generator tests (`test_generators.ts`) included; client-side monetization modals currently use local pass storage.",
+      "visualAssets": {
+        "ready": true,
+        "count": 3,
+        "highlights": [
+          "public/kunta-publications-logo.png",
+          "public/assets/kunta-publications-logo.png",
+          "src/assets/hero.png"
+        ]
+      },
+      "featured": true,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Self-publishers designing children's activity books for Amazon KDP spend days verifying puzzle solvability, laying out bleed margins, and formatting condensed answer keys.",
+        "solution": "Engineered a pure-TypeScript client-side studio combining algorithmic generators (DFS/BFS mazes, age-graded word searches, vector dot-to-dots), automated QC verification, interactive preview inspection, and pdf-lib 300-DPI print export.",
+        "outcome": "Compresses multi-week book production into minutes while guaranteeing zero unsolvable puzzles and Amazon KDP print-spec compliance."
+      },
+      "sourceType": "local-folder",
+      "visibility": "lab",
+      "isFlagship": false,
+      "showcaseTab": "R&D Labs",
+      "tagline": "Automates the creation of print-ready Amazon KDP children's activity books—saving publishers weeks of manual layout and verification work.",
+      "previewImage": "./assets/kids-kdp-logo.png",
+      "imageFit": "contain",
+      "needsScreenshotOrDocs": false
+    },
+    {
+      "id": "ornkart",
+      "folderName": "OrnKart",
+      "name": "OrnKart — AI-Native WebAR Gold Jewelry Store",
+      "category": "Interactive E-Commerce / WebAR App",
+      "businessValue": "Brings Lenskart-style virtual try-on to luxury gold and micro-plated jewelry while slashing content-creation time with AI product copywriting and reel scripting. Turns shoppers into promoters via viral WhatsApp family poll sharing.",
+      "techStack": [
+        "Next.js 14",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Prisma ORM",
+        "PostgreSQL / SQLite",
+        "MediaPipe",
+        "Three.js",
+        "Google Gemini API",
+        "Jimp"
+      ],
+      "keyFeatures": [
+        "Live WebAR try-on modal using real-time facial landmark tracking to overlay transparent jewelry PNGs",
+        "Server-side background removal API powered by Jimp for converting raw SKU photos into try-on overlays",
+        "AI Admin Dashboard integrating Gemini API to auto-generate luxury descriptions, SEO tags, and image prompts",
+        "Instagram Reel & Shorts video director / WebGL renderer and TTS voiceover endpoint",
+        "Viral WhatsApp Family Poll sharing modal and mock UPI/Razorpay checkout flow backed by Prisma schema (Product, AdminRecord, Analytics)"
+      ],
+      "complexity": "High",
+      "status": "WIP",
+      "deploymentNote": "Rich full-stack architecture complete; needs live PostgreSQL provisioning, production product imagery in `public/`, and real payment gateway integration.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": true,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Online jewelry buyers hesitate to purchase high-ticket pieces without seeing scale and fit, while boutique sellers struggle to produce luxury descriptions and short-form video ads for every SKU.",
+        "solution": "Architected an AI-native Next.js + Prisma storefront uniting browser-side MediaPipe WebAR try-on, Jimp background-removal APIs, Gemini-powered catalog copywriting, automated reel storyboards, and WhatsApp family polls.",
+        "outcome": "Consolidates storefront UX, virtual try-on, AI merchandising, and social growth loops into one cohesive D2C commerce platform."
+      },
+      "sourceType": "local-folder",
+      "visibility": "lab",
+      "isFlagship": false,
+      "showcaseTab": "R&D Labs",
+      "tagline": "Brings Lenskart-style virtual try-on to luxury gold and micro-plated jewelry while slashing content-creation time with AI product copywriting and reel scripting.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "navya-developers",
+      "folderName": "Navya",
+      "name": "Navya Developers — The Growth Corridor",
+      "category": "Corporate Website (Bilingual Real Estate)",
+      "businessValue": "Transforms a 13-year real estate track record of 23 housing and plotting communities into a credible, investor-grade digital ledger. Drives high-trust enquiries with side-by-side Telugu and English storytelling and direct WhatsApp outreach.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS v4",
+        "Lucide React",
+        "i18n (EN/TE)",
+        "WhatsApp API"
+      ],
+      "keyFeatures": [
+        "Bilingual English + Telugu (BiText) architecture covering 23 historical housing and plotting launches (2007–2020)",
+        "Interactive Growth Corridor stepper visualizing micro-market expansion along the Mumbai Highway corridor",
+        "Launch-vs-present price appreciation timeline ledger and comparison section",
+        "Due diligence transparency section, floating Auto-Scroll control, and sticky mobile WhatsApp action bar"
+      ],
+      "complexity": "Medium",
+      "status": "WIP",
+      "deploymentNote": "Nullified / excluded from public showcase per brand preference; replaced with white-label Sample Developers (Navya - Dummy) demo.",
+      "visualAssets": {
+        "ready": true,
+        "count": 1,
+        "highlights": [
+          "public/assets/navya-logo.jpg"
+        ]
+      },
+      "featured": false,
+      "showcaseRecommended": false,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Regional land developers often struggle to prove decades of appreciation history and trustworthiness online, especially to bilingual families evaluating long-term investments.",
+        "solution": "Created an editorial bilingual (English/Telugu) ledger site driven by a single editable projects.ts config, showcasing 23 delivered communities with interactive corridor navigation, appreciation metrics, and one-tap WhatsApp enquiry links.",
+        "outcome": "Turns raw legacy project records into an authoritative investor presentation that can be updated rapidly without touching layout code."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Transforms a 13-year real estate track record of 23 housing and plotting communities into a credible, investor-grade digital ledger.",
+      "previewImage": "./assets/navya-logo.jpg",
+      "imageFit": "contain",
+      "needsScreenshotOrDocs": false
+    },
+    {
+      "id": "blousematch",
+      "folderName": "BlouseMatch",
+      "name": "SareeMatch (BlouseMatch) — Color Proximity Matcher",
+      "category": "Full-Stack E-Commerce / Computer Vision Tool",
+      "businessValue": "Removes the guesswork of online ethnic-wear styling by scientifically matching saree photos to complementary blouses using perceptual CIEDE2000 color math. Increases cart confidence with side-by-side comparison and style modes.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Python FastAPI",
+        "NumPy",
+        "scikit-image (LAB/CIEDE2000)",
+        "Pillow"
+      ],
+      "keyFeatures": [
+        "Python FastAPI image pipeline performing Grey-World white balance, CLAHE contrast normalization, and RGB-to-LAB conversion",
+        "CIEDE2000 perceptual Delta-E matching against curated blouse inventory with ethnic color naming",
+        "Interactive Saree Canvas viewer extracting body, border, pallu, and custom-sampled pixel swatches",
+        "Style mode selector (direct match, contrast, etc.), fabric filters, side-by-side pair compare modal, and cart drawer",
+        "Client-side Delta-E fallback (clientDeltaE.ts) and backend unit tests (test_color_engine.py)"
+      ],
+      "complexity": "High",
+      "status": "WIP",
+      "deploymentNote": "Strong full-stack architecture with backend unit tests; needs hosted FastAPI endpoint and real product catalog photography.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": false,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Phone camera lighting distorts saree colors, causing frequent shade mismatches and returns when shoppers buy blouses online.",
+        "solution": "Combined a FastAPI computer-vision backend (white balance, CLAHE normalization, CIEDE2000 LAB Delta-E matching) with an interactive Next.js color-sampling canvas and comparison drawer.",
+        "outcome": "Proves scientifically accurate ethnic-wear matching with graceful client-side fallbacks, ready for real boutique inventory photography."
+      },
+      "sourceType": "local-folder",
+      "visibility": "lab",
+      "isFlagship": false,
+      "showcaseTab": "R&D Labs",
+      "tagline": "Removes the guesswork of online ethnic-wear styling by scientifically matching saree photos to complementary blouses using perceptual CIEDE2000 color math.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "d-fash",
+      "folderName": "D_Fash",
+      "name": "AI Brand & Muse Shorts Studio",
+      "category": "Full-Stack Generative Media Studio",
+      "businessValue": "Helps fashion and D2C brands generate multi-angle AI model photoshoots and vertical product shorts from a single product input. Automates team approvals and distribution straight to Telegram channels.",
+      "techStack": [
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Node.js",
+        "Express",
+        "Multer",
+        "Telegraf (Telegram Bot)",
+        "Gemini / Leonardo / Pollinations APIs"
+      ],
+      "keyFeatures": [
+        "Guided multi-step wizard: Category Selection, Muse Manager, Product Input, Angle Studio, Canvas Renderer, and Telegram Dispatch",
+        "Multi-provider AI image generation backend supporting Gemini, Leonardo, and Pollinations APIs",
+        "Express + Multer media pipeline managing uploads, generated galleries, and recorded video outputs",
+        "Built-in Telegram bot (telegraf) with interactive simulator for one-click short dispatch",
+        "Contains 98 real generated fashion/product visual outputs inside public/generated/"
+      ],
+      "complexity": "High",
+      "status": "WIP",
+      "deploymentNote": "Rich local Express + React studio with extensive generated sample assets; hardcoded `localhost:5000` URL needs env-var config for cloud deployment.",
+      "visualAssets": {
+        "ready": true,
+        "count": 98,
+        "highlights": [
+          "studio-app/public/generated/generated-1785671393773-352.jpg",
+          "studio-app/public/generated/generated-1785671545403-719.jpg",
+          "studio-app/public/generated/generated-1785672697953-227.jpg"
+        ]
+      },
+      "featured": false,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Apparel and lifestyle brands pay heavily for recurring studio shoots across angles, models, and vertical video formats for every new SKU drop.",
+        "solution": "Built a guided React + Express studio uniting prompt templates, multi-provider AI image APIs, canvas video composition, audio previews, and automated Telegram bot delivery.",
+        "outcome": "Validated with nearly 100 generated showcase assets, reducing campaign visual turnaround from days to minutes."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Helps fashion and D2C brands generate multi-angle AI model photoshoots and vertical product shorts from a single product input.",
+      "previewImage": "./assets/dfash-sample.jpg",
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": false
+    },
+    {
+      "id": "aptskola-aug-snapshot",
+      "folderName": "Aptskola - 15th Aug",
+      "name": "Apt Skola (August Snapshot)",
+      "category": "Archive / Version Snapshot",
+      "businessValue": "Historical August milestone snapshot of the Apt Skola board-selection web application preserved for rollback and iteration comparison.",
+      "techStack": [
+        "HTML5",
+        "Tailwind CSS",
+        "Vanilla JS",
+        "Web Workers",
+        "Razorpay",
+        "Custom Domain (CNAME)"
+      ],
+      "keyFeatures": [
+        "Earlier single-landing snapshot (index.html, Admin/index.html) prior to splitting out app.html and assessment.html"
+      ],
+      "complexity": "Low",
+      "status": "Prototype",
+      "deploymentNote": "Superseded by root `Aptskola` folder; exclude from public portfolio.",
+      "visualAssets": {
+        "ready": true,
+        "count": 3,
+        "highlights": [
+          "assets/og-image.png",
+          "sample_report_preview.png",
+          "Foviz Ad.jpg"
+        ]
+      },
+      "featured": false,
+      "showcaseRecommended": false,
+      "isArchiveOrTemplate": true,
+      "relatedFolder": "Aptskola",
+      "caseStudy": {
+        "challenge": "Maintaining safe rollbacks during active live monetization updates on a zero-build static web app.",
+        "solution": "Preserved a dated snapshot of the core landing, Web Worker calculator, and report-engine scripts.",
+        "outcome": "Served as an interim checkpoint before launching the expanded multi-page Aptskola release."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Historical August milestone snapshot of the Apt Skola board-selection web application preserved for rollback and iteration comparison.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "old-aptskola-archive",
+      "folderName": "Old AptSkola",
+      "name": "Apt Skola Historical Archive (+ Food Safety PWA)",
+      "category": "Archive / Legacy Snapshots",
+      "businessValue": "Preserves the complete iterative build history of Apt Skola (Nov 2025 – July 2026) along with a nested React/Vite `food-safety-pwa` sub-prototype.",
+      "techStack": [
+        "HTML5",
+        "Vanilla JS",
+        "Next.js (earlier rebuilds)",
+        "React / Vite (nested food-safety-pwa)",
+        "Gemini / Razorpay experiments"
+      ],
+      "keyFeatures": [
+        "870 archived files across dated 2025–2026 release backups, ad creatives, and form experiments",
+        "Includes a nested March 2026/AS-15th Mar/food-safety-pwa starter directory"
+      ],
+      "complexity": "Low",
+      "status": "Prototype",
+      "deploymentNote": "Internal historical archive — exclude from public portfolio; consider archiving externally or moving `food-safety-pwa` to its own folder.",
+      "visualAssets": {
+        "ready": true,
+        "count": 113,
+        "highlights": [
+          "AptSkola/Edu Partner.jpg",
+          "AptSkola/Road Map.jpg",
+          "AptSkola/Xray.jpg",
+          "AptSkola/March 2026/AS-15th Mar/assets/og-image.png"
+        ]
+      },
+      "featured": false,
+      "showcaseRecommended": false,
+      "isArchiveOrTemplate": true,
+      "relatedFolder": "Aptskola",
+      "caseStudy": {
+        "challenge": "Tracking iterative live experiments across copy, pricing tiers, form flows, and ad creatives over eight months of product evolution.",
+        "solution": "Archived dated milestone snapshots under Old AptSkola while migrating the production release to the clean root Aptskola directory.",
+        "outcome": "Provides a rich historical asset library (113 images/ad creatives) and reference archive without cluttering the live repository."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Preserves the complete iterative build history of Apt Skola (Nov 2025 – July 2026) along with a nested React/Vite food-safety-pwa sub-prototype.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "aptskola-ai-clips",
+      "folderName": "AptSkola_AI Clips",
+      "name": "AptSkola Reels Pipeline",
+      "category": "AI Video Automation Tool",
+      "businessValue": "Automates marketing video creation for Apt Skola by turning a single hook idea into a captioned vertical Reel/Short. Cuts social media production bottlenecks with zero-config TTS and video fallbacks.",
+      "techStack": [
+        "Python FastAPI",
+        "Jinja2 Templates",
+        "Google Gemini API",
+        "ElevenLabs API",
+        "MoviePy",
+        "Pillow",
+        "gTTS"
+      ],
+      "keyFeatures": [
+        "Gemini gemini-2.5-flash structured scriptwriter generating scroll hooks, problem statements, and CTAs",
+        "ElevenLabs timestamped voiceover synthesis with word-level caption synchronization and gTTS fallback",
+        "ImageMagick-free Pillow caption-burning renderer and dynamic gradient background loop generator",
+        "Dark-mode FastAPI web dashboard for triggering and monitoring background render jobs"
+      ],
+      "complexity": "Medium",
+      "status": "Prototype",
+      "deploymentNote": "Local Python FastAPI marketing utility; includes a sample rendered `.mp4` temporary artifact in root.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": false,
+      "showcaseRecommended": false,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Consistent short-form educational video marketing requires scripting, voice recording, caption timing, and editing—especially fragile on Windows machines requiring ImageMagick setup.",
+        "solution": "Created a self-contained FastAPI pipeline chaining Gemini JSON scripts, ElevenLabs word timestamps, and a custom Pillow/MoviePy subtitle engine with graceful offline/gTTS fallbacks.",
+        "outcome": "Enables rapid internal creation of branded YouTube Shorts and Instagram Reels from single-line content ideas."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Automates marketing video creation for Apt Skola by turning a single hook idea into a captioned vertical Reel/Short.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "chai-index",
+      "folderName": "Chai Index",
+      "name": "Chai Index (Michelin Edition)",
+      "category": "Interactive Discovery Map Web App",
+      "businessValue": "Showcases curated street-food and chai spots through an editorial, map-first discovery interface with mood-tag filtering. Delivers a memorable brand storytelling experience with animated loading and smooth detail drawers.",
+      "techStack": [
+        "React",
+        "Vite",
+        "Tailwind CSS v4",
+        "Leaflet / React-Leaflet",
+        "Framer Motion",
+        "Lucide React",
+        "GitHub Actions"
+      ],
+      "keyFeatures": [
+        "Full-viewport interactive Leaflet map displaying curated chai stalls from structured JSON (stalls.json)",
+        "Multi-tag mood filter bar dynamically updating plotted markers in real time",
+        "Animated detail slide-over panel, custom Michelin-edition branding, and Framer Motion loading screen",
+        "Timed engagement toast notification and GitHub Actions deployment workflow"
+      ],
+      "complexity": "Medium",
+      "status": "WIP",
+      "deploymentNote": "GitHub Actions workflow configured; README still default Vite template and dataset uses static `stalls.json`.",
+      "visualAssets": {
+        "ready": true,
+        "count": 5,
+        "highlights": [
+          "src/assets/hero.png",
+          "src/assets/chai-icon.png",
+          "src/assets/loading-chai.png",
+          "src/assets/loading-1.png",
+          "src/assets/loading-2.png"
+        ]
+      },
+      "featured": false,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Generic map directories bury beloved local cafés and street-chai culture under noisy reviews and cluttered pins.",
+        "solution": "Crafted a playful, editorial Leaflet + React discovery app blending mood-based filtering, custom illustrated loading assets, and crisp Framer Motion detail drawers.",
+        "outcome": "Demonstrates rapid geospatial product design ready to be adapted for tourism guides, store locators, or hyperlocal food curation."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Showcases curated street-food and chai spots through an editorial, map-first discovery interface with mood-tag filtering.",
+      "previewImage": "./assets/chai-loading.png",
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": false
+    },
+    {
+      "id": "chess-puzzles-kids",
+      "folderName": "Chess Puzzles",
+      "name": "Chess Quest — Castle Puzzles for Kids",
+      "category": "Interactive EdTech Game (Zero-Build)",
+      "businessValue": "Makes chess fundamentals joyful for children with a 50-level adventure map, animated dragon coach, and 3-tier non-punishing hints. Deploys instantly at zero cost on GitHub Pages with separate player and admin portals.",
+      "techStack": [
+        "HTML5",
+        "CSS3",
+        "Vanilla JS (ES Modules)",
+        "chess.js",
+        "Web Audio API",
+        "LocalStorage"
+      ],
+      "keyFeatures": [
+        "50 progressive puzzles organized across 5 themed worlds (Sunny Meadow to Dragon's Peak)",
+        "Animated mascot companion ('Sir Sparky') with reactive moods and encouraging storyline coaching",
+        "3-tier progressive hint engine (Nudge aura → Target ring → Animated Ghost Piece wand)",
+        "Adaptive difficulty engine, Lichess service connector, dedicated player.html analytics portal, and admin.html puzzle manager",
+        "Automated verification scripts (test_puzzles.js, test_new_features.js)"
+      ],
+      "complexity": "Medium",
+      "status": "WIP",
+      "deploymentNote": "Zero-build static site ready for instant GitHub Pages deployment; needs custom mascot/screenshot preview assets for portfolio display.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": false,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Standard adult chess trainers intimidate young beginners with stark interfaces, harsh error buzzers, and minimal scaffolding.",
+        "solution": "Handcrafted a zero-build ES Modules adventure game featuring a reactive mascot guide, 50 curated levels, a 3-tier visual hint ladder, and companion player-analytics and admin portals.",
+        "outcome": "Delivers an ultra-lightweight EdTech web app that runs smoothly on low-end tablets and deploys anywhere without a build pipeline."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Makes chess fundamentals joyful for children with a 50-level adventure map, animated dragon coach, and 3-tier non-punishing hints.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "puzzles-quest",
+      "folderName": "Puzzles Quest",
+      "name": "Chess Sprint Arena & Cognitive Triathlon",
+      "category": "Interactive Game / Live Event PWA",
+      "businessValue": "Turns dead tournament waiting-hall time into an energetic, sponsor-ready arcade competition across chess puzzles and cognitive triathlon challenges. Runs reliably even on spotty venue Wi-Fi with QR onboarding and live leaderboards.",
+      "techStack": [
+        "Next.js 15",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase",
+        "chess.js",
+        "react-chessboard",
+        "Web Audio API",
+        "PWA / Service Worker",
+        "canvas-confetti"
+      ],
+      "keyFeatures": [
+        "Live Chess Sprint Arena powered by CC0 Lichess UCI puzzle parser, auto opponent replies, and combo multiplier scoring",
+        "Expanded /triathlon arena adding procedural Spatial Slider, Mini Sudoku, and Memory Matrix disciplines",
+        "Anti-cheat/anti-capture canvas noise background and useScreenProtection hook",
+        "100% procedural Web Audio API sound synthesis (zero MP3 network overhead) and encouraging non-punishing UX",
+        "Separate Supabase schemas for chess sprints (schema.sql) and triathlon runs (triathlon_schema.sql), plus paywall/admin controls and QR codes"
+      ],
+      "complexity": "High",
+      "status": "WIP",
+      "deploymentNote": "Supersedes the earlier `Chess Quest` folder with the Cognitive Triathlon expansion; requires Supabase keys and final event branding/screenshots.",
+      "visualAssets": {
+        "ready": true,
+        "count": 1,
+        "highlights": [
+          "public/icon.svg"
+        ]
+      },
+      "featured": true,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Youth chess tournaments often suffer hours of idle waiting between rounds, and unstable venue connectivity breaks conventional cloud-only quiz or puzzle apps.",
+        "solution": "Built an offline-resilient Next.js 15 PWA combining a Lichess-powered chess sprint engine with a three-game Cognitive Triathlon, procedural Web Audio feedback, live Supabase leaderboards, and screen-protection overlays.",
+        "outcome": "Transforms tournament downtime into a monetizable, crowd-pleasing arcade event with instant zero-latency audio and resilient offline puzzle play."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Turns dead tournament waiting-hall time into an energetic, sponsor-ready arcade competition across chess puzzles and cognitive triathlon challenges.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "chess-quest-v1",
+      "folderName": "Chess Quest",
+      "name": "Chess Sprint Arena (Core Edition)",
+      "category": "Interactive Game / Live Event PWA",
+      "businessValue": "Provides a focused, distraction-free chess puzzle sprint arena for tournament waiting halls with instant QR joining and live Supabase leaderboards. Lighter single-discipline predecessor to the expanded Puzzles Quest triathlon suite.",
+      "techStack": [
+        "Next.js 15",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase",
+        "chess.js",
+        "react-chessboard",
+        "Web Audio API",
+        "PWA"
+      ],
+      "keyFeatures": [
+        "CC0 Lichess UCI puzzle engine with combo multipliers and procedural Web Audio effects",
+        "Offline-ready PWA Service Worker caching puzzle sets for low-connectivity halls",
+        "Live leaderboard, diagnostic hook, admin settings panel, paywall modal, and 4-table Supabase schema"
+      ],
+      "complexity": "Medium",
+      "status": "WIP",
+      "deploymentNote": "Superseded by `Puzzles Quest` (which adds the 3-game Cognitive Triathlon and anti-capture overlays).",
+      "visualAssets": {
+        "ready": true,
+        "count": 1,
+        "highlights": [
+          "public/icon.svg"
+        ]
+      },
+      "featured": false,
+      "showcaseRecommended": false,
+      "isArchiveOrTemplate": false,
+      "relatedFolder": "Puzzles Quest",
+      "caseStudy": {
+        "challenge": "Tournament organizers needed a lightweight standalone chess sprint competition app runnable during short round breaks.",
+        "solution": "Built a fast Next.js 15 + chess.js PWA backed by Supabase leaderboards and offline-cached Lichess tactical puzzles.",
+        "outcome": "Validated core gameplay and venue-resilient PWA caching before evolving into the broader Puzzles Quest platform."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Provides a focused, distraction-free chess puzzle sprint arena for tournament waiting halls with instant QR joining and live Supabase leaderboards.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "clientledger-pro",
+      "folderName": null,
+      "sourceType": "live-url",
+      "liveUrl": "https://ravitejabrt.github.io/Democlientledger/",
+      "name": "ClientLedger Pro — Monthly Recurring Billing Manager",
+      "category": "Login-Gated Billing & Ledger Web App",
+      "businessValue": "Offers small agencies and service providers an offline-first, private client billing and balance manager tailored for monthly recurring retainers in INR (`₹`). Keeps sensitive receivables private inside a local browser database.",
+      "techStack": [
+        "Client-Side SPA",
+        "Local Database Mode (Offline/Private)",
+        "GitHub Pages",
+        "INR (₹) Localization"
+      ],
+      "keyFeatures": [
+        "Branded INR (₹) sign-in portal with show/hide password toggle, local-database status indicator, and 1-click demo credential auto-fill",
+        "Positioned specifically for monthly recurring billing and client balance tracking with offline/private local storage"
+      ],
+      "complexity": "Medium",
+      "status": "Live",
+      "deploymentNote": "Verified live at https://ravitejabrt.github.io/Democlientledger/ (HTTP 200 OK, login-gated; inner billing dashboard not inspected behind auth). Background `/api/*` calls return 404 on static hosting.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": false,
+      "showcaseRecommended": false,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Small service practices tracking monthly recurring retainers often overpay for bloated invoicing SaaS or expose client balances in shared spreadsheets.",
+        "solution": "Delivered ClientLedger Pro, a private, login-gated recurring billing and client balance web portal engineered for INR local-database workflows.",
+        "outcome": "Live demo portal deployed; capture signed-in billing views and ledger exports before promoting to featured portfolio cards."
+      },
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Offers small agencies and service providers an offline-first, private client billing and balance manager tailored for monthly recurring retainers in INR (₹).",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "all-day-games",
+      "folderName": "All day games",
+      "name": "CommuterArena (Logic Arena) — 3-Minute Micro-PWA",
+      "category": "Interactive Game / Commuter PWA",
+      "businessValue": "Captures micro-session mobile attention during short commutes with 3-minute Speed Sudoku, Word Search, and Sentence Recall challenges paired with downloadable daily PDF digests. Offers an ideal engagement shell for ed-media or sponsorship brands.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Framer Motion",
+        "jsPDF",
+        "qrcode",
+        "canvas-confetti",
+        "LocalStorage",
+        "PWA"
+      ],
+      "keyFeatures": [
+        "Playable Speed Sudoku and 8×8 Word Search canvases plus AI Sentence Recall evaluator",
+        "Timed Sprint Lobby, Leaderboard modal, sound effects engine, and downloadable Daily Commuter PDF Digest (jsPDF)",
+        "Admin panel, PWA install/offline banner, and QR code sharing",
+        "Structured React Context state management (GameContext.tsx) with dedicated TypeScript types"
+      ],
+      "complexity": "Medium",
+      "status": "WIP",
+      "deploymentNote": "Working multi-view Next.js micro-PWA; README is default template, `prisma/` folder exists without active cloud DB wiring, and custom icons/screenshots are still pending.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": false,
+      "showcaseRecommended": false,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Commuters have fragmented 3-minute windows where heavy apps feel slow and simple games offer little takeaway value.",
+        "solution": "Built a fast Next.js standalone PWA bundling sprint timers, word/sudoku puzzles, sentence recall scoring, and instant jsPDF digest generation.",
+        "outcome": "Demonstrates rapid micro-PWA prototyping for daily habit-forming entertainment and sponsored challenge campaigns."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Captures micro-session mobile attention during short commutes with 3-minute Speed Sudoku, Word Search, and Sentence Recall challenges paired with downloadable daily PDF digests.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "corealign",
+      "folderName": "CoreAlign",
+      "name": "CoreAlign — Relational Schema Engine",
+      "category": "Interactive Psychometric Web App / PWA",
+      "businessValue": "Moves relationship compatibility beyond superficial quizzes using reaction-time calibration, narrative trade-offs, and implicit association scoring. Generates shareable partner comparison profiles directly via URL parameters.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS v4",
+        "Framer Motion",
+        "PWA / Service Worker"
+      ],
+      "keyFeatures": [
+        "Six-stage guided psychometric flow: Welcome, Motor Latency Calibration (useDoubleRAF), Narrative Scenarios, Zero-Sum Token Allocation, Implicit Association Test (IAT), and Profile Dashboard",
+        "Vector scoring engine (scoring.ts) computing cultural friction and relational alignment dimensions",
+        "URL-parameter partner profile comparison for side-by-side compatibility visualization without requiring accounts",
+        "Installable PWA manifest, service worker, and custom app icons (logo192.png, logo512.png)"
+      ],
+      "complexity": "Medium",
+      "status": "WIP",
+      "deploymentNote": "Complete interactive client-side engine; needs custom README, visual screenshots, and optional backend analytics/persistence.",
+      "visualAssets": {
+        "ready": true,
+        "count": 3,
+        "highlights": [
+          "public/logo512.png",
+          "public/logo192.png",
+          "src/assets/hero.png"
+        ]
+      },
+      "featured": false,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Self-report compatibility questionnaires suffer from social-desirability bias, producing shallow matches that miss deeper value trade-offs.",
+        "solution": "Developed a client-side React + TypeScript PWA combining baseline motor-latency calibration, forced-choice token budgeting, and a double-RAF Implicit Association Test with serverless URL-encoded partner matching.",
+        "outcome": "Showcases precision timing UX and creative psychometric scoring with zero backend hosting or user registration friction."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Moves relationship compatibility beyond superficial quizzes using reaction-time calibration, narrative trade-offs, and implicit association scoring.",
+      "previewImage": "./assets/corealign-logo.png",
+      "imageFit": "contain",
+      "needsScreenshotOrDocs": false
+    },
+    {
+      "id": "rawd-dance-heuristics",
+      "folderName": "RawD",
+      "name": "DanceHeuristics (RawD) — AI Dance Audition Platform",
+      "category": "Full-Stack AI & Competition Web App",
+      "businessValue": "Automates objective preliminary judging for large-scale dance competitions by scoring pose kinematics and beat-sync timing alongside public and peer voting. Scales auditions transparently with anti-fraud weighted ballots.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Prisma ORM",
+        "PostgreSQL / SQLite",
+        "Supabase",
+        "MediaPipe Tasks Vision",
+        "Python FastAPI",
+        "Librosa"
+      ],
+      "keyFeatures": [
+        "Client-side MediaPipe skeletal pose estimation and kinematics engine measuring sharpness, alignment, and stability",
+        "Python FastAPI audio-analysis microservice using Librosa to detect beat transients and sync against physical kinetic peaks",
+        "Multi-table Prisma schema (Contestant, AIScorecard, PublicVote, PeerBallot, AccessCode, SystemConfig)",
+        "Multi-channel voting routes (/vote/[slug], /vote/portal/[slug], /vote/wa/[slug], /peer-ballot) with weighted OAuth/anonymous votes",
+        "Contestant registration, audition gallery, share banners, background processing worker route, and Admin review portal"
+      ],
+      "complexity": "High",
+      "status": "WIP",
+      "deploymentNote": "Contains bundled local `python-embed` environment for audio analysis; needs cloud deployment of FastAPI microservice and branded media assets.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": true,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Judging hundreds of remote video dance auditions manually is slow and subjective, while open online polls are easily skewed without structured verification and peer evaluation.",
+        "solution": "Built a hybrid Next.js + Prisma + Python FastAPI platform that combines MediaPipe kinematic pose analysis with Librosa audio-onset beat alignment, feeding an automated AIScorecard alongside weighted public, WhatsApp, and peer ballots.",
+        "outcome": "Creates a transparent, scalable audition pipeline covering registration, automated heuristic scoring, viral sharing, and final Top-16 moderation."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Automates objective preliminary judging for large-scale dance competitions by scoring pose kinematics and beat-sync timing alongside public and peer voting.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "comic-studio",
+      "folderName": "Comic",
+      "name": "Financial Literacy Comic Book Authoring Suite",
+      "category": "Full-Stack AI Authoring Studio",
+      "businessValue": "Converts complex financial video summaries and AI scripts into illustrated comic chapters with consistent recurring characters. Accelerates educational publishing for fin-ed creators and content agencies.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "HTML5 Canvas",
+        "Python FastAPI",
+        "aiosqlite / SQLite",
+        "Pillow",
+        "ReportLab"
+      ],
+      "keyFeatures": [
+        "Dual script parser turning raw text or structured JSON into panel cards with speaker-detected dialogue and speech balloons",
+        "Character Bible backed by SQLite with pre-built cast (Flex, Penny, Debt Monster, Cash Cow) and automatic prompt consistency injection",
+        "Modular image pipeline supporting offline comic mockups, ComfyUI local API, and Automatic1111 SD WebUI",
+        "Canvas editor, generation queue, and ReportLab PDF publishing suite with automated test_suite.py"
+      ],
+      "complexity": "High",
+      "status": "WIP",
+      "deploymentNote": "Complete local FastAPI + React authoring suite with sample rendered panels; suited as an internal tool or cloud-hosted creator app.",
+      "visualAssets": {
+        "ready": true,
+        "count": 2,
+        "highlights": [
+          "assets/chapters/test_chapter/panel_1.png",
+          "assets/chapters/test_chapter/panel_2.png"
+        ]
+      },
+      "featured": false,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Creating recurring educational comics fails with generic AI tools because character appearances drift between panels and speech-bubble layout requires manual design work.",
+        "solution": "Engineered a full-stack FastAPI + React studio with a persistent Character Bible prompt-injection layer, automatic dialogue balloon parsing, pluggable ComfyUI/SD backends, and an offline stylized mockup renderer.",
+        "outcome": "Empowers financial educators to move from raw summary notes to print-exportable comic chapters in a fraction of traditional illustration time."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Converts complex financial video summaries and AI scripts into illustrated comic chapters with consistent recurring characters.",
+      "previewImage": "./assets/comic-panel.png",
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": false
+    },
+    {
+      "id": "old-foviz-archive",
+      "folderName": "Old Foviz",
+      "name": "Foviz Legacy Single-File Snapshot",
+      "category": "Archive / Legacy Snapshot",
+      "businessValue": "Single-file legacy backup (`Foviz.html`) of the earlier Foviz landing page superseded by the current `Foviz/` folder.",
+      "techStack": [
+        "HTML5",
+        "Vanilla JS"
+      ],
+      "keyFeatures": [
+        "Monolithic Foviz.html early concept page"
+      ],
+      "complexity": "Low",
+      "status": "Prototype",
+      "deploymentNote": "Superseded by `Foviz/`; exclude from public portfolio.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": false,
+      "showcaseRecommended": false,
+      "isArchiveOrTemplate": true,
+      "relatedFolder": "Foviz",
+      "caseStudy": {
+        "challenge": "Preserving the original single-file brand draft prior to adding Supabase client persistence and structured SEO.",
+        "solution": "Retained as a single HTML archive before migrating active development into Foviz/.",
+        "outcome": "Kept purely for historical reference."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Single-file legacy backup (Foviz.html) of the earlier Foviz landing page superseded by the current Foviz/ folder.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "kdp-studio",
+      "folderName": "KDP",
+      "name": "KDP Studio — Full-Stack Book Creation Suite",
+      "category": "Full-Stack Publishing Dashboard",
+      "businessValue": "Provides indie publishers an end-to-end workspace for niche research, interior building, cover wrapping, QA validation, and ZIP bundle export. Streamlines multi-book KDP operations from one unified desktop-style dashboard.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Node.js",
+        "Express",
+        "pdf-lib",
+        "PDFKit",
+        "Archiver",
+        "Concurrently"
+      ],
+      "keyFeatures": [
+        "Monorepo architecture (client/ + server/) with dedicated Express API routes for projects, niche hub, KDP specs, PDF rendering, QA, kids studio, and export bundles",
+        "Server-side KDP spine/bleed calculator, cover PDF engine, interior PDF engine, and ZIP archiver",
+        "Dedicated frontend studios for Dashboard, Niche Hub, Interior Builder, Cover Studio, Kids Studio, and Export Manager",
+        "Automated verification scripts (test_verification.mjs, test_kids_verification.mjs)"
+      ],
+      "complexity": "High",
+      "status": "WIP",
+      "deploymentNote": "Complete client/server monorepo designed for local or hosted Node execution; needs visual showcase assets and persistent cloud DB if deployed as SaaS.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": false,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Independent publishers juggle disconnected calculators, layout apps, and QA checklists to get both adult low-content and kids books approved by Amazon KDP.",
+        "solution": "Built a cohesive React + Express publishing suite with dedicated backend PDF engines (pdf-lib & PDFKit), automated QA validators, visual bleed guides, and one-click ZIP export bundling.",
+        "outcome": "Centralizes the entire KDP book pipeline into a repeatable production studio ready for internal publishing teams or SaaS packaging."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Provides indie publishers an end-to-end workspace for niche research, interior building, cover wrapping, QA validation, and ZIP bundle export.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "maan-vs-toshi",
+      "folderName": "Maan vs Tosh Fun",
+      "name": "Maan vs Toshi — Road Trip Activity Fun PWA",
+      "category": "Interactive Kids PWA (Personalized Edition)",
+      "businessValue": "Showcases how our automated Kids KDP engine can be re-skinned rapidly into a custom, 100%-offline family road-trip companion with auto-resume progress per child. Adds interactive mandala coloring art to keep kids engaged screen-responsibly.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS v4",
+        "pdf-lib",
+        "LocalStorage",
+        "vite-plugin-pwa",
+        "Vercel / GitHub Actions"
+      ],
+      "keyFeatures": [
+        "Personalized two-child profile switcher (Maan & Toshi) that auto-resumes each child's exact last played page offline",
+        "Extends the Kids KDP core engine with an interactive MandalaArtCanvas and algorithmic mandalaGenerator",
+        "Pre-seeded Road Trip Vacation books with mazes, word searches, dot-to-dots, sudoku, and PDF export",
+        "Configured for both GitHub Pages (deploy.yml) and Vercel deployment"
+      ],
+      "complexity": "Medium",
+      "status": "WIP",
+      "deploymentNote": "Branded variant/fork of `Kids KDP` adding Mandala art tools and dual-child auto-resume; shares package name `kids-kdp`.",
+      "visualAssets": {
+        "ready": true,
+        "count": 3,
+        "highlights": [
+          "public/kunta-publications-logo.png",
+          "public/assets/kunta-publications-logo.png",
+          "src/assets/hero.png"
+        ]
+      },
+      "featured": false,
+      "showcaseRecommended": false,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Families traveling offline need engaging, age-tailored puzzle books that remember each child's individual progress without ads or logins.",
+        "solution": "Forked and extended the Kids KDP Activity Studio engine with per-child LocalStorage session resume, pre-seeded travel books, and a procedural Mandala drawing canvas.",
+        "outcome": "Proves rapid white-label customization of core product engines into personalized, offline-first consumer experiences."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Showcases how our automated Kids KDP engine can be re-skinned rapidly into a custom, 100%-offline family road-trip companion with auto-resume progress per child.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "metabolicsync",
+      "folderName": "Veekshita",
+      "name": "MetabolicSync — AI Nutrition & Circadian PWA",
+      "category": "Health & Wellness Interactive Web App / PWA",
+      "businessValue": "Delivers personalized precision-nutrition macros, circadian sleep recovery syncing, and weekly plateau recalibration in one sleek mobile-first PWA. Simplifies food tracking with visual meal scanning and a hidden cooking-oil estimator.",
+      "techStack": [
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "PWA / Service Worker",
+        "LocalStorage",
+        "Lucide React",
+        "canvas-confetti"
+      ],
+      "keyFeatures": [
+        "Mifflin-St Jeor BMR & TDEE onboarding engine with Fat Loss, Hypertrophy, and Recomposition macro partitioning plus Metric/Imperial toggle",
+        "Camera/upload meal logger with AI parsing preview UI, instant-scan presets, and hidden cooking-medium/oil estimator slider (+0 to +260 kcal)",
+        "Circadian & Sleep Recovery Sync module, Metabolic Coach view, and weekly Plateau Recalibration loop",
+        "Real-time 5-meal + beverage daily nutritional ledger with circular progress visuals and offline PWA manifest"
+      ],
+      "complexity": "Medium",
+      "status": "WIP",
+      "deploymentNote": "Polished React PWA architecture with offline SW; `aiFoodVisionService.js` currently uses simulated/client vision parsing ready to connect to a live Gemini Vision endpoint.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": false,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Conventional calorie trackers ignore hidden cooking oils common in home and restaurant meals and treat sleep/circadian timing separately from daily nutrition.",
+        "solution": "Built a responsive Vite PWA pairing evidence-based Mifflin-St Jeor macro engines with an intuitive oil-correction slider, visual meal-logging workflows, and dedicated circadian recovery screens.",
+        "outcome": "Provides a compelling health-tech prototype ready to connect to a live multimodal Vision API for real-world user pilots."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Delivers personalized precision-nutrition macros, circadian sleep recovery syncing, and weekly plateau recalibration in one sleek mobile-first PWA.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "mindclash-arena",
+      "folderName": "Freemium-Chess",
+      "name": "MindClash Arena — Skill Puzzles & Tournaments",
+      "category": "Interactive Game / Tournament Platform",
+      "businessValue": "Engages competitive audiences with three fast-paced spatial, memory, and routing puzzle disciplines wrapped in a tournament leaderboard economy. Ready for brand-sponsored challenges, freemium passes, and lead capture.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS v4",
+        "pdf-lib",
+        "canvas-confetti",
+        "LocalStorage",
+        "vite-plugin-pwa",
+        "Vercel / GitHub Actions"
+      ],
+      "keyFeatures": [
+        "Three playable puzzle engines: Tangram Dash (drag/rotate spatial silhouette fit), Matrix Snap (3-second flash visual memory), and Logic Flow (non-overlapping laser path routing)",
+        "Unified public tournament landing page, Tournament Arena wrapper, Wallet modal, Education modal, and Prize Victory celebrations",
+        "Automated test harness (test_tournaments.ts), PWA plugin, and both GitHub Actions & Vercel deployment configs"
+      ],
+      "complexity": "Medium",
+      "status": "WIP",
+      "deploymentNote": "Has deployment configs (`vercel.json`, `deploy.yml`); wallet/UPI payout logic is currently simulated client-side (real-money gaming requires partner compliance review).",
+      "visualAssets": {
+        "ready": true,
+        "count": 3,
+        "highlights": [
+          "public/kunta-publications-logo.png",
+          "public/assets/kunta-publications-logo.png",
+          "src/assets/hero.png"
+        ]
+      },
+      "featured": false,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Single-mechanic web quiz games lose repeat players quickly, whereas brands need varied, snackable skill challenges to sustain tournament engagement.",
+        "solution": "Built a modular Vite + TypeScript tournament shell housing three original tactile puzzle games (Tangram Dash, Matrix Snap, Logic Flow) with persistent scoring, victory modals, and PWA offline caching.",
+        "outcome": "Provides a versatile white-label skill-gaming engine suitable for educational competitions, corporate engagement events, and freemium consumer campaigns."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Engages competitive audiences with three fast-paced spatial, memory, and routing puzzle disciplines wrapped in a tournament leaderboard economy.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "nexus-collections",
+      "folderName": null,
+      "sourceType": "live-url",
+      "liveUrl": "https://ravitejabrt.github.io/nexus-collections/",
+      "name": "Nexus Collections — Corporate Debt Recovery Portal",
+      "category": "Multi-Role Collections & Recovery Web App",
+      "businessValue": "Streamlines B2B invoice recovery by separating master-admin portfolio control from field collection agent workspaces. Supports bring-your-own Supabase database setup with instant role-based access.",
+      "techStack": [
+        "Client-Side SPA",
+        "Supabase (Runtime Connection Modal)",
+        "Role-Based Access (Prime User / Agent)",
+        "GitHub Pages"
+      ],
+      "keyFeatures": [
+        "Interactive runtime Connect Supabase Database modal allowing admins to plug in Project URL & anon key directly from the browser",
+        "Dual-role entry portal separating Prime User (Master Administrator) (invoice entry, agent assignment, progress pie charts, rewards) from Collection Agents (assigned accounts, dues, recovered collections)",
+        "Named agent profile selector with passcode login and 1-click demo access shortcuts for rapid stakeholder walkthroughs"
+      ],
+      "complexity": "Medium",
+      "status": "Live",
+      "deploymentNote": "Verified live at https://ravitejabrt.github.io/nexus-collections/ (HTTP 200 OK, login-gated; inner workspace not audited past login screen). Background `/api/*` requests return 404 on static hosting.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": false,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Corporate debt-recovery teams need separate visibility for managers tracking aging invoices and agents logging daily collections, without expensive enterprise CRM licenses.",
+        "solution": "Created a dual-role web portal (Nexus Collections) featuring runtime Supabase connection setup, separate Prime User and Agent workspaces, and instant demo-access controls.",
+        "outcome": "Live on GitHub Pages as a ready-to-connect collections portal showcasing practical multi-role SaaS patterns and BYO-database flexibility."
+      },
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Streamlines B2B invoice recovery by separating master-admin portfolio control from field collection agent workspaces.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "quest90",
+      "folderName": "Quest90",
+      "name": "Quest90 — Family Habit & Future-Readiness Tracker",
+      "category": "Gamified Habit Dashboard / PWA",
+      "businessValue": "Keeps families accountable across 90-day learning and habit sprints with tactile liquid-fill streak grids and spaced-repetition recall modules. Works privately on-device with optional Supabase sync for multi-device households.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Framer Motion",
+        "canvas-confetti",
+        "LocalStorage",
+        "Supabase (Optional)",
+        "GitHub Actions"
+      ],
+      "keyFeatures": [
+        "Visual 90-day habit streak grid with liquid-fill animations and Family Shield streak-protection indicator",
+        "1-3-7 spaced-repetition recall modal reinforcing long-term learning",
+        "Bento-grid dashboard (/dashboard), landing page with PathFinder (/), login (/login), and admin (/admin) routes",
+        "Custom usePersistentState hook for zero-login LocalStorage persistence and GitHub Pages deploy workflow"
+      ],
+      "complexity": "Medium",
+      "status": "WIP",
+      "deploymentNote": "GitHub Pages deploy workflow configured in `q90/`; currently runs on LocalStorage with Supabase packages installed for future cloud sync.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": false,
+      "showcaseRecommended": false,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Standard checklist apps rarely motivate children or families to stick with 90-day skill-building routines beyond the first week.",
+        "solution": "Designed a Bento-style Next.js tracker pairing visual 90-circle streak grids, streak-protection shields, and 1-3-7 memory recall prompts backed by frictionless LocalStorage persistence.",
+        "outcome": "Provides a clean, privacy-friendly habit product foundation ready to scale with Supabase multi-device family sync."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Keeps families accountable across 90-day learning and habit sprints with tactile liquid-fill streak grids and spaced-repetition recall modules.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "navya-dummy-template",
+      "folderName": "Navya - Dummy",
+      "name": "Sample Developers — Bilingual Real Estate Corridor Showcase",
+      "category": "Corporate Website (Bilingual Template)",
+      "businessValue": "Reusable bilingual (English & Telugu) real estate corridor showcase demonstrating 13-year project ledgers, appreciation timelines, due diligence, and direct WhatsApp enquiries without exposing private client data.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS v4",
+        "Lucide React",
+        "i18n (EN/TE)"
+      ],
+      "keyFeatures": [
+        "Bilingual English + Telugu (BiText) real estate project ledger and hero storytelling",
+        "Interactive Growth Corridor stepper visualizing micro-market expansion",
+        "Launch-vs-present price appreciation timeline and comparison section",
+        "Due diligence transparency section, floating auto-scroll, and sticky mobile WhatsApp bar"
+      ],
+      "complexity": "Low",
+      "status": "WIP",
+      "deploymentNote": "Active white-label demo template (Navya - Dummy folder) featured in R&D Labs.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": false,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "relatedFolder": "Navya",
+      "caseStudy": {
+        "challenge": "Real estate developers need to demonstrate multi-year appreciation track records online to bilingual families without relying on static PDFs or generic templates.",
+        "solution": "Engineered a reusable white-label Vite + React + TypeScript bilingual corridor website driven by editable config files for fast onboarding.",
+        "outcome": "Serves as a polished, client-safe R&D Labs demo ready to customize with any property developer brand and project history."
+      },
+      "sourceType": "local-folder",
+      "visibility": "lab",
+      "isFlagship": false,
+      "showcaseTab": "R&D Labs",
+      "tagline": "Reusable bilingual (English & Telugu) real estate corridor showcase demonstrating project ledgers, appreciation timelines, and direct WhatsApp enquiries.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "spice-ledger",
+      "folderName": null,
+      "sourceType": "live-url",
+      "liveUrl": "https://ravitejabrt.github.io/spice-ledger/",
+      "name": "Spice Ledger — Chili Purchase & Installment Tracker",
+      "category": "Login-Gated Financial Ledger Web App",
+      "businessValue": "Provides a focused, password-protected ledger portal tailored for tracking chili procurement purchases and installment payments. Gives agro traders streamlined account access from any mobile or desktop browser.",
+      "techStack": [
+        "Client-Side SPA",
+        "GitHub Pages",
+        "Login-Gated Auth Screen"
+      ],
+      "keyFeatures": [
+        "Branded dark-maroon authentication portal dedicated to chili procurement & installment tracking",
+        "Secure Login ID / Password access screen with guided demo credential hint for stakeholder evaluation"
+      ],
+      "complexity": "Medium",
+      "status": "Live",
+      "deploymentNote": "Verified live at https://ravitejabrt.github.io/spice-ledger/ (HTTP 200 OK, login-gated; inner dashboard features not inspected behind auth). Background `/api/state` returns 404 on static hosting.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": false,
+      "showcaseRecommended": false,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Chili procurement buyers frequently manage staggered farmer/supplier payments across multiple installments where paper notebooks cause balance disputes.",
+        "solution": "Built a lightweight, branded login-gated web ledger (Spice Ledger) hosted statically on GitHub Pages for fast trader access.",
+        "outcome": "Live demo portal deployed; inner ledger screenshots and feature specs should be added after signed-in verification before featuring publicly."
+      },
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Provides a focused, password-protected ledger portal tailored for tracking chili procurement purchases and installment payments.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "suvicha",
+      "folderName": "Suvicha",
+      "name": "Suvicha — Couture Blouse Design Platform (Scaffold)",
+      "category": "Prototype / Project Scaffold",
+      "businessValue": "Planned AI-assisted ethnic couture & embroidery design platform with curated blouse pattern imagery staged for rapid development. Pre-wired with Next.js, Gemini AI SDK, and Supabase dependencies.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS (Turbopack)",
+        "@google/genai",
+        "@supabase/supabase-js"
+      ],
+      "keyFeatures": [
+        "Initialized Next.js App Router scaffold with Gemini AI and Supabase dependencies installed",
+        "7 curated blouse embroidery design assets staged (blouse-base, cutwork-jaal, guttapusalu-royal, minimal-butti, peacock-kundan, temple-kasu, zardosi-lotus)",
+        "PWA app icons (icon-192.png, icon-512.png) prepared in public/icons/"
+      ],
+      "complexity": "Low",
+      "status": "Prototype",
+      "deploymentNote": "Early-stage scaffold only — `src/app/page.tsx` is still the default Next.js starter template. Do not showcase publicly yet.",
+      "visualAssets": {
+        "ready": true,
+        "count": 9,
+        "highlights": [
+          "public/designs/guttapusalu-royal.jpg",
+          "public/designs/peacock-kundan.jpg",
+          "public/designs/temple-kasu.jpg",
+          "public/designs/zardosi-lotus.jpg",
+          "public/icons/icon-512.png"
+        ]
+      },
+      "featured": false,
+      "showcaseRecommended": false,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Boutique embroidery clients struggle to visualize traditional motif placements (Zardosi, Kundan, Temple Kasu, Cutwork) before placing bespoke orders.",
+        "solution": "Initialized a modern Next.js + Gemini + Supabase workspace and staged a library of 7 reference embroidery textures and PWA assets.",
+        "outcome": "Ready for UI implementation into an interactive configurator or AI blouse-design studio."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Planned AI-assisted ethnic couture & embroidery design platform with curated blouse pattern imagery staged for rapid development.",
+      "previewImage": "./assets/suvicha-sample.jpg",
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": false
+    },
+    {
+      "id": "telugumemes",
+      "folderName": "Tmemes",
+      "name": "TeluguMemes.com — Regional Meme Hub & CMS",
+      "category": "Community Content Platform / Web App",
+      "businessValue": "Centralizes trending Telugu meme templates, actor directories, and audio soundboards with a built-in creator editor. Automates daily content ingestion through a GitHub Actions scraper and human-in-the-loop moderation queue.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase (SSR + Postgres)",
+        "GitHub Actions Cron",
+        "Vercel"
+      ],
+      "keyFeatures": [
+        "Multi-route hub covering /templates, /trending, /soundboard, /create, /admin/ingest, and /admin/review-queue",
+        "HTML5 Canvas meme editor with actor/emotion tagging and community upvote API",
+        "Automated daily scraper workflow (.github/workflows/daily-scraper.yml) staging content for admin moderation",
+        "8-table Supabase Postgres schema (actors, emotions, templates, soundboard_clips, community_memes, upvotes, junction tables) plus moderation migration"
+      ],
+      "complexity": "High",
+      "status": "Live",
+      "deploymentNote": "Configured with `vercel.json`, Supabase SSR/server helpers, SQL migrations, and scheduled daily scraper workflow.",
+      "visualAssets": {
+        "ready": false,
+        "count": 0,
+        "highlights": []
+      },
+      "featured": false,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Regional meme creators waste time hunting across fragmented WhatsApp groups and social feeds for clean templates, dialogues, and audio clips.",
+        "solution": "Built a full-stack Next.js + Supabase platform featuring searchable actor/emotion metadata, an in-browser canvas creator, soundboard grid, and an automated GitHub Actions ingestion pipeline feeding an admin review queue.",
+        "outcome": "Creates a scalable, moderation-safe regional media hub ready to grow organic traffic and community submissions automatically."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Centralizes trending Telugu meme templates, actor directories, and audio soundboards with a built-in creator editor.",
+      "previewImage": null,
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": true
+    },
+    {
+      "id": "bookworms",
+      "folderName": "Bookworms",
+      "name": "Visual Book Reader (Bookworms) — AI Video Generator",
+      "category": "Full-Stack AI Content Automation Tool",
+      "businessValue": "Transforms book screenshots or YouTube/Instagram reel links into ready-to-post 9:16 educational shorts with kinetic captions and vector infographics. Gives creators a human-in-the-loop approval dashboard before auto-publishing.",
+      "techStack": [
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Axios",
+        "Python FastAPI",
+        "SQLAlchemy / SQLite",
+        "Gemini API",
+        "Edge-TTS / ElevenLabs",
+        "yt-dlp",
+        "Pillow / FFmpeg"
+      ],
+      "keyFeatures": [
+        "Multi-modal ingestion supporting book page screenshots (OCR) and video URL transcript extraction (yt-dlp / youtube-transcript-api)",
+        "Structured JSON storyboard and affiliate copy generator with 2D neon vector schematic scene rendering",
+        "Voice generation supporting ElevenLabs word timestamps and zero-cost Edge-TTS fallback",
+        "React approval dashboard with job cards, stats overview, settings modal, and video preview modal",
+        "Modular dispatcher architecture for Instagram Reels and YouTube Shorts publishing"
+      ],
+      "complexity": "High",
+      "status": "WIP",
+      "deploymentNote": "Local desktop full-stack pipeline with launcher scripts (`start_app.bat/.ps1`) and sample renders in `temp/`; needs cleanup of temp artifacts and cloud worker hosting for SaaS use.",
+      "visualAssets": {
+        "ready": true,
+        "count": 13,
+        "highlights": [
+          "assets/sample_images/atomic_habits_sample.png",
+          "temp/test-atomic-habits-001/scenes/scene_00.png",
+          "temp/test-atomic-habits-001/scenes/scene_01.png"
+        ]
+      },
+      "featured": false,
+      "showcaseRecommended": true,
+      "isArchiveOrTemplate": false,
+      "caseStudy": {
+        "challenge": "Turning dense book highlights into high-retention vertical videos requires hours of scripting, diagramming, caption syncing, and editing.",
+        "solution": "Architected an end-to-end FastAPI + React studio that extracts key mental models via Gemini/yt-dlp, synthesizes narration and neon vector diagrams, stitches 9:16 videos with kinetic captions, and queues outputs for human review.",
+        "outcome": "Automates 90% of repeatable educational short-form video production while keeping creators in control of final brand quality."
+      },
+      "sourceType": "local-folder",
+      "visibility": "hidden",
+      "isFlagship": false,
+      "showcaseTab": "Hidden",
+      "tagline": "Transforms book screenshots or YouTube/Instagram reel links into ready-to-post 9:16 educational shorts with kinetic captions and vector infographics.",
+      "previewImage": "./assets/bookworms-sample.png",
+      "imageFit": "cover",
+      "needsScreenshotOrDocs": false
+    }
+  ],
+  "updatedAt": "2026-12-27T10:55:24+05:30",
+  "curatedScope": {
+    "coreDelivery": [
+      {
+        "title": "Corporate, Export & 3D WebGL Sites",
+        "description": "High-contrast responsive websites with custom design systems, interactive spec tables, SEO/JSON-LD, bilingual EN/TE copy, and React Three Fiber 3D hero scenes.",
+        "proof": [
+          "BRT Agro",
+          "Ven R&D Labs",
+          "Frut Cake",
+          "Foviz"
+        ]
+      },
+      {
+        "title": "Vertical Business ERPs & Ledgers (INR)",
+        "description": "Domain-built Indian SMB tools covering double-entry accounting, GST (GSTR-1/3B ITC), Tally-style keyboard hotkeys, fuel-station UST tank dips/DSRs, and 6-role hospital workflows.",
+        "proof": [
+          "BRT Prime",
+          "Teja Fuel Station",
+          "Sanjeevani Hospital",
+          "AgroSync"
+        ]
+      },
+      {
+        "title": "Offline-First PWAs & Field Operations",
+        "description": "Installable mobile-first web apps with Service Workers, Wake Lock, LocalStorage/IndexedDB persistence, QR onboarding, and bilingual voice/audio alerts for zero-downtime field use.",
+        "proof": [
+          "Thoma BLOOMS",
+          "GateKeeper AI",
+          "Housie!",
+          "Apt Skola"
+        ]
+      },
+      {
+        "title": "Multi-Role Dashboards & Admin Portals",
+        "description": "Role-segregated workspaces (Admin, Owner, Staff, Coach, Parent, Guard) powered by Supabase, Firebase Firestore, or Google Sheets Apps Script proxies with CSV/Excel imports.",
+        "proof": [
+          "AgroSync",
+          "GateKeeper AI",
+          "Chess Stride",
+          "Thoma BLOOMS"
+        ]
+      },
+      {
+        "title": "Interactive Tools, Publishing & Applied AI",
+        "description": "In-browser OCR (Tesseract.js), WebAR/color-matching prototypes, algorithmic 300-DPI PDF generators (pdf-lib), Web Worker calculators, and interactive assessment funnels.",
+        "proof": [
+          "Apt Skola",
+          "AgroSync",
+          "Kids KDP",
+          "OrnKart",
+          "SareeMatch"
+        ]
+      }
+    ],
+    "enterpriseExtensions": [
+      {
+        "title": "Webhook-Verified Billing & GST Subscriptions",
+        "description": "Upgrading live client-side Razorpay checkout and mock UPI flows into server-verified webhooks, recurring subscription entitlements, refunds, and automated GST invoicing.",
+        "partnerScope": "Recommended with payment/fintech compliance review for escrow, wallets, or RMG custody."
+      },
+      {
+        "title": "Dedicated AI / Computer Vision Cloud Workers",
+        "description": "Containerizing FastAPI media, OCR, color-matching, and pose-analysis microservices onto managed GPU/CPU cloud workers (Cloud Run, Fly.io, Modal) with async queues and object storage.",
+        "partnerScope": "Pair with MLOps/SRE specialists for high-throughput video transcoding or custom model training."
+      },
+      {
+        "title": "Hardened Multi-Tenant Auth & Row-Level Security",
+        "description": "Evolving runtime DB connectors and role passcode gates into full Supabase Auth (OAuth/OTP/SSO), strict tenant-isolated RLS policies, and centralized audit logging.",
+        "partnerScope": "Enterprise SAML/SCIM federation scoped alongside identity/security specialists."
+      },
+      {
+        "title": "Formal Compliance, Clinical & Security Audits",
+        "description": "Extending interactive operations demos (like Sanjeevani Hospital HIS/LIS) into regulated production systems with encrypted storage, backups, and regulatory documentation.",
+        "partnerScope": "Requires accredited partners for HIPAA/DISHA clinical compliance, PCI-DSS Level 1, VAPT, and SOC 2 / ISO 27001."
+      }
+    ]
+  }
+}
